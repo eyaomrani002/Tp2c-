@@ -1,0 +1,211 @@
+﻿@{
+    ViewData["Title"] = "Accès Refusé";
+}
+
+<div class="container-fluid py-4">
+    <div class="row justify-content-center">
+        <div class="col-xl-6 col-lg-8">
+            <div class="text-center">
+                <!-- Icon -->
+                <div class="access-denied-icon mb-4">
+                    <i class="bi bi-shield-exclamation"></i>
+                </div>
+
+                <!-- Title -->
+                <h1 class="display-4 fw-bold text-danger mb-3">Accès Refusé</h1>
+
+                <!-- Message -->
+                <p class="fs-5 text-muted mb-4">
+                    Vous n'avez pas l'autorisation nécessaire pour accéder à cette ressource.
+                </p>
+
+                <!-- Additional Info -->
+                <div class="alert alert-warning border-0 mb-4">
+                    <div class="d-flex align-items-center">
+                        <i class="bi bi-info-circle-fill me-3 fs-4"></i>
+                        <div>
+                            <h5 class="alert-heading mb-2">Pourquoi cette page ?</h5>
+                            <p class="mb-0">
+                                Cette page s'affiche lorsque vous essayez d'accéder à une ressource
+                                pour laquelle vous ne disposez pas des permissions nécessaires.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Solutions -->
+                <div class="card border-0 shadow-sm mb-4">
+                    <div class="card-body">
+                        <h5 class="card-title text-dark mb-3">
+                            <i class="bi bi-lightbulb me-2"></i>Que pouvez-vous faire ?
+                        </h5>
+                        <ul class="list-unstyled">
+                            <li class="mb-2">
+                                <i class="bi bi-check-circle text-success me-2"></i>
+                                Vérifiez que vous êtes connecté avec le bon compte
+                            </li>
+                            <li class="mb-2">
+                                <i class="bi bi-check-circle text-success me-2"></i>
+                                Contactez l'administrateur pour obtenir les permissions nécessaires
+                            </li>
+                            <li>
+                                <i class="bi bi-check-circle text-success me-2"></i>
+                                Retournez à la page d'accueil et naviguez vers une autre section
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="d-flex flex-column flex-md-row gap-3 justify-content-center">
+                    <a asp-controller="Home" asp-action="Index" class="btn btn-primary btn-lg px-4">
+                        <i class="bi bi-house me-2"></i>Retour à l'accueil
+                    </a>
+
+                    @if (User.Identity.IsAuthenticated)
+                    {
+                        <form method="post" asp-controller="Account" asp-action="Logout" class="d-inline">
+                            <button type="submit" class="btn btn-outline-secondary btn-lg px-4">
+                                <i class="bi bi-box-arrow-right me-2"></i>Changer de compte
+                            </button>
+                        </form>
+                    }
+                    else
+                    {
+                        <a asp-controller="Account" asp-action="Login" class="btn btn-outline-primary btn-lg px-4">
+                            <i class="bi bi-box-arrow-in-right me-2"></i>Se connecter
+                        </a>
+                    }
+                </div>
+
+                <!-- Contact Info -->
+                <div class="mt-5 pt-4 border-top">
+                    <p class="text-muted mb-2">
+                        Si vous pensez qu'il s'agit d'une erreur, contactez l'administrateur :
+                    </p>
+                    <a href="mailto:admin@webapptp2.com" class="btn btn-outline-dark">
+                        <i class="bi bi-envelope me-2"></i>Contacter l'administrateur
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .access-denied-icon {
+        width: 120px;
+        height: 120px;
+        background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto;
+        box-shadow: 0 8px 25px rgba(220, 38, 38, 0.3);
+    }
+
+        .access-denied-icon i {
+            font-size: 3.5rem;
+            color: white;
+        }
+
+    .alert-warning {
+        border-radius: 16px;
+        background: #fffbf0;
+        border: 2px solid #fef3c7;
+    }
+
+    .card {
+        border-radius: 16px;
+    }
+
+    .btn {
+        border-radius: 12px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+    }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+        }
+
+    @@keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .access-denied-icon,
+    h1,
+    p,
+    .alert,
+    .card,
+    .d-flex {
+        animation: fadeInUp 0.6s ease-out;
+    }
+
+    h1 {
+        animation-delay: 0.1s;
+    }
+
+    p {
+        animation-delay: 0.2s;
+    }
+
+    .alert {
+        animation-delay: 0.3s;
+    }
+
+    .card {
+        animation-delay: 0.4s;
+    }
+
+    .d-flex {
+        animation-delay: 0.5s;
+    }
+
+    @@media (max-width: 768px) {
+        .access-denied-icon {
+            width: 100px;
+            height: 100px;
+        }
+
+            .access-denied-icon i {
+                font-size: 2.5rem;
+            }
+
+        .display-4 {
+            font-size: 2rem;
+        }
+
+        .btn-lg {
+            padding: 12px 24px;
+            font-size: 1rem;
+        }
+    }
+</style>
+
+@section Scripts {
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Ajouter une animation supplémentaire au chargement
+            const elements = document.querySelectorAll('.access-denied-icon, h1, p, .alert, .card, .btn');
+            elements.forEach((element, index) => {
+                element.style.animationDelay = `${index * 0.1}s`;
+            });
+
+            // Auto-redirection après 30 secondes
+            setTimeout(() => {
+                window.location.href = '@Url.Action("Index", "Home")';
+            }, 30000);
+        });
+    </script>
+}

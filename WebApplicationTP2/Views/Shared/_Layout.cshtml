@@ -1,4 +1,6 @@
-﻿<!DOCTYPE html>
+﻿@using Microsoft.AspNetCore.Identity
+@inject SignInManager<IdentityUser> SignInManager
+<!DOCTYPE html>
 <html lang="fr" data-bs-theme="light">
 <head>
     <meta charset="utf-8" />
@@ -15,7 +17,6 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <!-- Custom CSS -->
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
-
     <style>
         :root {
             --primary-color: #2563eb;
@@ -242,6 +243,16 @@
             font-weight: 700;
         }
 
+        /* User Info */
+        .user-info {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #64748b;
+            font-weight: 500;
+            font-size: 0.9rem;
+        }
+
         /* Toggle Button */
         .navbar-toggler-modern {
             border: none;
@@ -288,111 +299,30 @@
                     color: var(--primary-dark);
                     text-decoration: underline;
                 }
+
+        /* Dropdown Administration */
+        .dropdown-menu {
+            border: none;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            padding: 8px;
+        }
+
+        .dropdown-item {
+            border-radius: 8px;
+            padding: 10px 16px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+            .dropdown-item:hover {
+                background: #f1f5f9;
+                transform: translateX(5px);
+            }
     </style>
 
     <!-- Media Queries pour la navbar responsive -->
-    <style>
-        @@media (max-width: 1199.98px) {
-            .search-form-modern {
-                min-width: 280px;
-            }
-        }
-
-        @@media (max-width: 991.98px) {
-            :root {
-                --navbar-height: 80px;
-            }
-
-            body {
-                padding-top: var(--navbar-height);
-            }
-
-            .navbar-modern {
-                height: var(--navbar-height);
-            }
-
-            .navbar-collapse-modern {
-                position: absolute;
-                top: 100%;
-                left: 0;
-                right: 0;
-                background: white;
-                backdrop-filter: blur(20px);
-                border-top: 1px solid #e2e8f0;
-                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-                padding: 20px;
-            }
-
-            .navbar-nav-modern {
-                gap: 5px;
-                height: auto;
-            }
-
-            .nav-item-modern {
-                height: auto;
-            }
-
-            .nav-link-modern {
-                padding: 16px 20px !important;
-                border-radius: 12px;
-                border-bottom: none !important;
-                height: auto;
-            }
-
-            .search-form-modern {
-                min-width: 100%;
-                margin: 15px 0;
-            }
-
-            .nav-actions {
-                margin: 15px 0 0 0;
-                justify-content: center;
-            }
-
-            .navbar-brand-modern {
-                font-size: 1.6rem;
-            }
-
-            .brand-icon {
-                width: 40px;
-                height: 40px;
-            }
-        }
-
-        @@media (max-width: 575.98px) {
-            .navbar-brand-modern {
-                font-size: 1.4rem;
-            }
-
-            .brand-icon {
-                width: 36px;
-                height: 36px;
-                font-size: 1.1rem;
-            }
-
-            .nav-link-modern {
-                padding: 14px 16px !important;
-                font-size: 1rem;
-            }
-        }
-
-        /* Animation pour la navbar */
-        @@keyframes slideDown {
-            from {
-                transform: translateY(-100%);
-                opacity: 0;
-            }
-
-            to {
-                transform: translateY(0);
-                opacity: 1;
-            }
-        }
-
-        .navbar-modern {
-            animation: slideDown 0.5s ease-out;
-        }
-    </style>
+   
 </head>
 <body>
     <header>
@@ -417,29 +347,50 @@
                 <div class="collapse navbar-collapse navbar-collapse-modern" id="navbarContent">
                     <ul class="navbar-nav navbar-nav-modern ms-3">
                         <li class="nav-item-modern">
-                            <a class="nav-link-modern active" asp-controller="Home" asp-action="Index">
+                            <a class="nav-link-modern @(ViewContext.RouteData.Values["Controller"]?.ToString() == "Home" && ViewContext.RouteData.Values["Action"]?.ToString() == "Index" ? "active" : "")"
+                               asp-controller="Home" asp-action="Index">
                                 <i class="bi bi-house"></i>
                                 <span>Accueil</span>
                             </a>
                         </li>
                         <li class="nav-item-modern">
-                            <a class="nav-link-modern" asp-controller="Product" asp-action="Index">
+                            <a class="nav-link-modern @(ViewContext.RouteData.Values["Controller"]?.ToString() == "Product" ? "active" : "")"
+                               asp-controller="Product" asp-action="Index">
                                 <i class="bi bi-box-seam"></i>
                                 <span>Produits</span>
                             </a>
                         </li>
                         <li class="nav-item-modern">
-                            <a class="nav-link-modern" asp-controller="Category" asp-action="Index">
+                            <a class="nav-link-modern @(ViewContext.RouteData.Values["Controller"]?.ToString() == "Category" ? "active" : "")"
+                               asp-controller="Category" asp-action="Index">
                                 <i class="bi bi-tags"></i>
                                 <span>Catégories</span>
                             </a>
                         </li>
-                        <li class="nav-item-modern">
-                            <a class="nav-link-modern" asp-controller="Home" asp-action="Privacy">
-                                <i class="bi bi-shield-check"></i>
-                                <span>Confidentialité</span>
-                            </a>
-                        </li>
+
+                        <!-- Menu Administration pour les Admins -->
+                        @if (SignInManager.IsSignedIn(User) && User.IsInRole("Admin"))
+                        {
+                            <li class="nav-item-modern dropdown">
+                                <a class="nav-link-modern dropdown-toggle" href="#" data-bs-toggle="dropdown">
+                                    <i class="bi bi-gear"></i>
+                                    <span>Administration</span>
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li>
+                                        <a class="dropdown-item" asp-controller="Admin" asp-action="CreateRole">
+                                            <i class="bi bi-plus-circle me-2"></i>Créer un rôle
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" asp-controller="Admin" asp-action="ListRoles">
+                                            <i class="bi bi-list-ul me-2"></i>Liste des rôles
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+                        }
+                       
                     </ul>
 
                     <div class="search-container">
@@ -453,6 +404,31 @@
 
                         <!-- Action Buttons -->
                         <div class="nav-actions">
+                            @if (SignInManager.IsSignedIn(User))
+                            {
+                                <!-- User is logged in -->
+                                <form method="post" asp-controller="Account" asp-action="Logout">
+                                    <button type="submit" class="action-btn" title="Déconnexion">
+                                        <i class="bi bi-box-arrow-right"></i>
+                                    </button>
+                                </form>
+                                <div class="user-info">
+                                    <i class="bi bi-person-circle"></i>
+                                    <span>@User.Identity?.Name</span>
+                                </div>
+                            }
+                            else
+                            {
+                                <!-- User is not logged in -->
+                                <a asp-controller="Account" asp-action="Login" class="action-btn" title="Connexion">
+                                    <i class="bi bi-box-arrow-in-right"></i>
+                                </a>
+                                <a asp-controller="Account" asp-action="Register" class="action-btn" title="Inscription">
+                                    <i class="bi bi-person-plus"></i>
+                                </a>
+                            }
+
+                            <!-- Additional action buttons -->
                             <a href="#" class="action-btn">
                                 <i class="bi bi-heart"></i>
                                 <span class="badge-notification">3</span>
@@ -460,9 +436,6 @@
                             <a href="#" class="action-btn">
                                 <i class="bi bi-cart3"></i>
                                 <span class="badge-notification">5</span>
-                            </a>
-                            <a href="#" class="action-btn">
-                                <i class="bi bi-person"></i>
                             </a>
                         </div>
                     </div>
@@ -531,8 +504,44 @@
                     this.style.transform = 'translateY(0)';
                 });
             });
+
+            // Gestion active state pour les dropdowns
+            const dropdownItems = document.querySelectorAll('.dropdown-item');
+            dropdownItems.forEach(item => {
+                item.addEventListener('click', function() {
+                    dropdownItems.forEach(i => i.classList.remove('active'));
+                    this.classList.add('active');
+                });
+            });
         });
 
+        // Gestion des messages de validation
+        document.addEventListener('DOMContentLoaded', function() {
+            // Masquer les messages d'alerte après 5 secondes
+            const alerts = document.querySelectorAll('.alert');
+            alerts.forEach(alert => {
+                setTimeout(() => {
+                    alert.style.opacity = '0';
+                    setTimeout(() => alert.remove(), 300);
+                }, 5000);
+            });
+
+            // Validation des formulaires en temps réel
+            const forms = document.querySelectorAll('form');
+            forms.forEach(form => {
+                const inputs = form.querySelectorAll('input[required]');
+                inputs.forEach(input => {
+                    input.addEventListener('blur', function() {
+                        if (this.value.trim() === '') {
+                            this.classList.add('is-invalid');
+                        } else {
+                            this.classList.remove('is-invalid');
+                            this.classList.add('is-valid');
+                        }
+                    });
+                });
+            });
+        });
     </script>
 </body>
 </html>

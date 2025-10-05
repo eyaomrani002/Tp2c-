@@ -65,3 +65,9 @@ wwwroot\lib\jquery\dist\jquery.min.map
 wwwroot\lib\jquery\LICENSE.txt
 wwwroot\images\328aabc1-9439-4604-a943-6ca1f9d21505_noimage.jpg.jpg
 wwwroot\images\3958f612-5ceb-439f-803f-a9d3537489ca_noimage.jpg.jpg
+wwwroot\images\be2877a2-ef5e-4e3b-9d4a-358df26b8c30_noimage.jpg.jpg
+wwwroot\images\94c802d2-be6a-4991-ae80-007feefbe9c2_lenovo.jpg
+wwwroot\images\d3ccba6b-faba-41d7-9098-e06b2e84c4b3_hp.jpg
+wwwroot\images\7c299da9-a14a-4850-af86-1f43d7a28673_bmw.jpg
+wwwroot\images\80d6ffe1-41a6-4850-b5b2-47b247595f55_souris-hp.jpg
+wwwroot\images\5be0ed9a-d2cd-445c-8a57-60b85dc915c3_tapis souris.jpg

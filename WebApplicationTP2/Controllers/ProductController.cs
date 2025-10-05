@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Http;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Rendering;
 using WebApplicationTP2.Models;
@@ -7,6 +8,7 @@ using WebApplicationTP2.ViewModels;
 
 namespace WebApplicationTP2.Controllers
 {
+    [Authorize(Roles = "Admin,Manager")]
     public class ProductController : Controller
     {
         private readonly IProductRepository _productRepo;
@@ -20,8 +22,28 @@ namespace WebApplicationTP2.Controllers
             _host = host;
         }
 
+        // ✅ Accessible à tous (même non connectés)
+        [AllowAnonymous]
         public IActionResult Index() => View(_productRepo.GetAll());
 
+        // ✅ Accessible à tous (même non connectés)
+        [AllowAnonymous]
+        public IActionResult Details(int id)
+        {
+            var product = _productRepo.GetById(id);
+            if (product == null) return NotFound();
+            return View(product);
+        }
+
+        // ✅ Accessible à tous (même non connectés)
+        [AllowAnonymous]
+        public IActionResult Search(string val)
+        {
+            var result = _productRepo.FindByName(val);
+            return View("Index", result);
+        }
+
+        // ❌ Nécessite Admin ou Manager (gardé par l'attribut de classe)
         public IActionResult Create()
         {
             ViewBag.CategoryId = new SelectList(_categoryRepo.GetAll(), "CategoryId", "CategoryName");
@@ -60,14 +82,7 @@ namespace WebApplicationTP2.Controllers
             return View(model);
         }
 
-        public IActionResult Details(int id)
-        {
-            var product = _productRepo.GetById(id);
-            if (product == null) return NotFound();
-            return View(product);
-        }
-
-        // GET: ProductController/Edit/5
+        // ❌ Nécessite Admin ou Manager (gardé par l'attribut de classe)
         public IActionResult Edit(int id)
         {
             var product = _productRepo.GetById(id);
@@ -87,15 +102,12 @@ namespace WebApplicationTP2.Controllers
             return View(model);
         }
 
-        // POST: ProductController/Edit/5
         [HttpPost]
         [ValidateAntiForgeryToken]
-
         public IActionResult Edit(EditViewModel model)
         {
             ViewBag.CategoryId = new SelectList(_categoryRepo.GetAll(), "CategoryId", "CategoryName");
-            // Check if the provided data is valid, if not rerender the edit view
-            // so the user can correct and resubmit the edit form
+
             if (ModelState.IsValid)
             {
                 var product = _productRepo.GetById(model.ProductId);
@@ -124,21 +136,7 @@ namespace WebApplicationTP2.Controllers
             return View(model);
         }
 
-        [NonAction]
-        private string ProcessUploadedFile(EditViewModel model)
-        {
-            string uniqueFileName = null;
-            if (model.ImagePath != null)
-            {
-                string uploads = Path.Combine(_host.WebRootPath, "images");
-                uniqueFileName = Guid.NewGuid().ToString() + "_" + model.ImagePath.FileName;
-                string filePath = Path.Combine(uploads, uniqueFileName);
-                using (var stream = new FileStream(filePath, FileMode.Create))
-                    model.ImagePath.CopyTo(stream);
-            }
-            return uniqueFileName;
-        }
-
+        // ❌ Nécessite Admin ou Manager (gardé par l'attribut de classe)
         public IActionResult Delete(int id)
         {
             var product = _productRepo.GetById(id);
@@ -153,10 +151,19 @@ namespace WebApplicationTP2.Controllers
             return RedirectToAction("Index");
         }
 
-        public IActionResult Search(string val)
+        [NonAction]
+        private string ProcessUploadedFile(EditViewModel model)
         {
-            var result = _productRepo.FindByName(val);
-            return View("Index", result);
+            string uniqueFileName = null;
+            if (model.ImagePath != null)
+            {
+                string uploads = Path.Combine(_host.WebRootPath, "images");
+                uniqueFileName = Guid.NewGuid().ToString() + "_" + model.ImagePath.FileName;
+                string filePath = Path.Combine(uploads, uniqueFileName);
+                using (var stream = new FileStream(filePath, FileMode.Create))
+                    model.ImagePath.CopyTo(stream);
+            }
+            return uniqueFileName;
         }
     }
 }

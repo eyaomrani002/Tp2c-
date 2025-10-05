@@ -1,0 +1,72 @@
+﻿@model List<WebApplicationTP2.ViewModels.UserRoleViewModel>
+@{
+    ViewData["Title"] = "Gérer les utilisateurs";
+    var roleId = ViewBag.roleId;
+}
+
+<div class="container-fluid py-4">
+    <div class="row justify-content-center">
+        <div class="col-xl-6 col-lg-8">
+            <div class="card border-0 shadow-lg">
+                <div class="card-body p-5">
+                    <div class="text-center mb-4">
+                        <div class="admin-icon bg-info mb-3">
+                            <i class="bi bi-people text-white"></i>
+                        </div>
+                        <h1 class="display-6 fw-bold text-gradient">Gérer les utilisateurs</h1>
+                        <p class="text-muted">Ajouter ou retirer des utilisateurs du rôle</p>
+                    </div>
+
+                    <form method="post">
+                        <div class="card border-0 bg-light">
+                            <div class="card-body">
+                                @for (int i = 0; i < Model.Count; i++)
+                                {
+                                    <div class="form-check user-check-item mb-3 p-3 bg-white rounded">
+                                        <input type="hidden" asp-for="@Model[i].UserId" />
+                                        <input type="hidden" asp-for="@Model[i].UserName" />
+
+                                        <input asp-for="@Model[i].IsSelected" class="form-check-input" />
+                                        <label class="form-check-label d-flex align-items-center" asp-for="@Model[i].IsSelected">
+                                            <i class="bi bi-person-circle me-3 text-primary fs-5"></i>
+                                            <div>
+                                                <div class="fw-bold">@Model[i].UserName</div>
+                                                <small class="text-muted">ID: @Model[i].UserId.Substring(0, 8)...</small>
+                                            </div>
+                                        </label>
+                                    </div>
+                                }
+                            </div>
+                        </div>
+
+                        <div class="d-flex justify-content-between align-items-center mt-5 pt-4 border-top">
+                            <a asp-action="EditRole" asp-route-id="@roleId" class="btn btn-outline-secondary btn-lg px-4">
+                                <i class="bi bi-arrow-left me-2"></i>Retour
+                            </a>
+                            <button type="submit" class="btn btn-success btn-lg px-5 py-3">
+                                <i class="bi bi-check-circle me-2"></i>Mettre à jour
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .user-check-item {
+        transition: all 0.3s ease;
+        border: 2px solid transparent;
+    }
+
+        .user-check-item:hover {
+            border-color: #3b82f6;
+            transform: translateX(5px);
+        }
+
+    .form-check-input:checked {
+        background-color: #3b82f6;
+        border-color: #3b82f6;
+    }
+</style>

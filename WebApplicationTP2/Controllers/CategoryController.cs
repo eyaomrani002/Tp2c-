@@ -1,10 +1,12 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
+using System.Collections.Generic;
 using WebApplicationTP2.Models;
 using WebApplicationTP2.Models.Repositories;
-using System.Collections.Generic;
 
 namespace WebApplicationTP2.Controllers
 {
+    [Authorize(Roles = "Admin,Manager")]
     public class CategoryController : Controller
     {
         private readonly ICategoryRepository _categoryRepo;
@@ -14,13 +16,16 @@ namespace WebApplicationTP2.Controllers
             _categoryRepo = categoryRepo;
         }
 
-        // GET: CategoryController
+        // ✅ Accessible à tous (même non connectés)
+        [AllowAnonymous]
         public IActionResult Index()
         {
-            List<Category> categories = _categoryRepo.GetAll().ToList(); return View(categories ?? new List<Category>());
+            List<Category> categories = _categoryRepo.GetAll().ToList();
+            return View(categories ?? new List<Category>());
         }
 
-        // GET: CategoryController/Details/5
+        // ✅ Accessible à tous (même non connectés)
+        [AllowAnonymous]
         public IActionResult Details(int id)
         {
             var category = _categoryRepo.GetById(id);
@@ -28,18 +33,16 @@ namespace WebApplicationTP2.Controllers
             return View(category);
         }
 
-        // GET: CategoryController/Create
+        // ❌ Nécessite Admin ou Manager (gardé par l'attribut de classe)
         public IActionResult Create()
         {
             return View();
         }
 
-        // POST: CategoryController/Create
         [HttpPost]
         [ValidateAntiForgeryToken]
         public IActionResult Create(Category category)
         {
-            // <-- breakpoint ici
             if (ModelState.IsValid)
             {
                 try
@@ -49,7 +52,6 @@ namespace WebApplicationTP2.Controllers
                 }
                 catch (Exception ex)
                 {
-                    // Affiche l’erreur dans la page
                     ModelState.AddModelError("", ex.Message);
                     return View(category);
                 }
@@ -57,7 +59,7 @@ namespace WebApplicationTP2.Controllers
             return View(category);
         }
 
-        // GET: CategoryController/Edit/5
+        // ❌ Nécessite Admin ou Manager (gardé par l'attribut de classe)
         public IActionResult Edit(int id)
         {
             var category = _categoryRepo.GetById(id);
@@ -65,7 +67,6 @@ namespace WebApplicationTP2.Controllers
             return View(category);
         }
 
-        // POST: CategoryController/Edit/5
         [HttpPost]
         [ValidateAntiForgeryToken]
         public IActionResult Edit(int id, Category category)
@@ -80,7 +81,7 @@ namespace WebApplicationTP2.Controllers
             return View(category);
         }
 
-        // GET: CategoryController/Delete/5
+        // ❌ Nécessite Admin ou Manager (gardé par l'attribut de classe)
         public IActionResult Delete(int id)
         {
             var category = _categoryRepo.GetById(id);
@@ -88,7 +89,6 @@ namespace WebApplicationTP2.Controllers
             return View(category);
         }
 
-        // POST: CategoryController/Delete/5
         [HttpPost, ActionName("Delete")]
         [ValidateAntiForgeryToken]
         public IActionResult DeleteConfirmed(int id)
