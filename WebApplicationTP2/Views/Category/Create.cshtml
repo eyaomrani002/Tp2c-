@@ -1,0 +1,185 @@
+﻿@model WebApplicationTP2.Models.Category
+
+@{
+    ViewData["Title"] = "Créer une catégorie";
+}
+
+<div class="container-fluid py-4">
+    <div class="row justify-content-center">
+        <div class="col-xl-6 col-lg-8">
+            <!-- Header -->
+            <div class="d-flex justify-content-between align-items-center mb-5">
+                <div>
+                    <h1 class="display-5 fw-bold text-gradient mb-2">Créer une catégorie</h1>
+                    <p class="text-muted fs-5">Ajoutez une nouvelle catégorie à votre catalogue</p>
+                </div>
+                <a asp-action="Index" class="btn btn-outline-secondary btn-lg">
+                    <i class="bi bi-arrow-left me-2"></i>Retour
+                </a>
+            </div>
+
+            <!-- Form Card -->
+            <div class="card border-0 shadow-lg form-card">
+                <div class="card-body p-5">
+                    <form asp-action="Create" method="post" class="needs-validation" novalidate>
+                        <!-- Validation Summary -->
+                        <div asp-validation-summary="All" class="alert alert-danger border-0 mb-4"></div>
+
+                        <!-- Category Name -->
+                        <div class="form-group-modern mb-4">
+                            <label asp-for="CategoryName" class="form-label-modern">
+                                <i class="bi bi-tag me-2"></i>Nom de la catégorie
+                            </label>
+                            <div class="input-group-modern">
+                                <input asp-for="CategoryName" class="form-control-modern"
+                                       placeholder="Entrez le nom de la catégorie"
+                                       required />
+                                <i class="bi bi-tags input-icon"></i>
+                            </div>
+                            <span asp-validation-for="CategoryName" class="validation-message"></span>
+                            <div class="form-text">Le nom doit être unique et descriptif</div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="form-group-modern mt-5 pt-4 border-top">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <a asp-action="Index" class="btn btn-outline-secondary btn-lg px-4">
+                                    <i class="bi bi-x-circle me-2"></i>Annuler
+                                </a>
+                                <button type="submit" class="btn btn-success btn-lg px-5 py-3 submit-btn">
+                                    <i class="bi bi-plus-circle me-2"></i>Créer la catégorie
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .text-gradient {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+
+    .form-card {
+        border-radius: 20px;
+        background: white;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .form-group-modern {
+        position: relative;
+    }
+
+    .form-label-modern {
+        font-weight: 600;
+        color: #2d3748;
+        margin-bottom: 8px;
+        display: block;
+        font-size: 1rem;
+    }
+
+    .input-group-modern {
+        position: relative;
+    }
+
+    .form-control-modern {
+        width: 100%;
+        padding: 14px 50px 14px 16px;
+        border: 2px solid #e2e8f0;
+        border-radius: 12px;
+        background: #f8fafc;
+        font-size: 1rem;
+        transition: all 0.3s ease;
+        height: 52px;
+    }
+
+        .form-control-modern:focus {
+            outline: none;
+            border-color: #667eea;
+            background: white;
+            box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.1);
+            transform: translateY(-1px);
+        }
+
+    .input-icon {
+        position: absolute;
+        right: 16px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: #a0aec0;
+        font-size: 1.1rem;
+    }
+
+    .validation-message {
+        display: block;
+        margin-top: 6px;
+        font-size: 0.875rem;
+        color: #e53e3e;
+        font-weight: 500;
+    }
+
+    .form-text {
+        font-size: 0.875rem;
+        color: #6b7280;
+        margin-top: 4px;
+    }
+
+    .submit-btn {
+        background: linear-gradient(135deg, #48bb78 0%, #38a169 100%);
+        border: none;
+        border-radius: 12px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 15px rgba(72, 187, 120, 0.3);
+    }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(72, 187, 120, 0.4);
+        }
+
+    @@media (max-width: 768px) {
+        .d-flex {
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+            .d-flex .btn {
+                width: 100%;
+            }
+    }
+</style>
+
+@section Scripts {
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Form validation
+            const form = document.querySelector('.needs-validation');
+            form.addEventListener('submit', function (event) {
+                if (!form.checkValidity()) {
+                    event.preventDefault();
+                    event.stopPropagation();
+                }
+                form.classList.add('was-validated');
+            }, false);
+
+            // Real-time validation
+            const categoryInput = document.getElementById('CategoryName');
+            categoryInput.addEventListener('input', function () {
+                if (this.value.length > 0) {
+                    this.classList.remove('is-invalid');
+                    this.classList.add('is-valid');
+                } else {
+                    this.classList.remove('is-valid');
+                    this.classList.add('is-invalid');
+                }
+            });
+        });
+    </script>
+}

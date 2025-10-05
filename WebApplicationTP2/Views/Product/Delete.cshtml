@@ -1,0 +1,331 @@
+﻿@model WebApplicationTP2.Models.Product
+@{
+    ViewData["Title"] = "Supprimer un produit";
+    var photoPath = "~/images/" + (Model.Image ?? "noimage.jpg");
+    var stockStatus = Model.QteStock > 0 ? "En stock" : "Rupture de stock";
+    var stockClass = Model.QteStock > 0 ? "success" : "danger";
+}
+
+<div class="container-fluid py-4">
+    <div class="row justify-content-center">
+        <div class="col-xl-6 col-lg-8">
+            <!-- Header -->
+            <div class="text-center mb-5">
+                <div class="delete-icon mb-4">
+                    <i class="bi bi-exclamation-triangle"></i>
+                </div>
+                <h1 class="display-5 fw-bold text-danger mb-3">Supprimer le produit</h1>
+                <p class="text-muted fs-5">Cette action est irréversible</p>
+            </div>
+
+            <!-- Warning Alert -->
+            <div class="alert alert-danger border-0 shadow-sm mb-5">
+                <div class="d-flex align-items-center">
+                    <i class="bi bi-exclamation-octagon-fill me-3 fs-4"></i>
+                    <div>
+                        <h5 class="alert-heading mb-2">Attention !</h5>
+                        <p class="mb-0">Vous êtes sur le point de supprimer définitivement ce produit. Cette action ne peut pas être annulée.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Summary Card -->
+            <div class="card border-0 shadow-lg mb-5">
+                <div class="card-header bg-danger text-white py-3">
+                    <h4 class="mb-0"><i class="bi bi-box-seam me-2"></i>Produit à supprimer</h4>
+                </div>
+                <div class="card-body p-4">
+                    <div class="row">
+                        <!-- Product Image -->
+                        <div class="col-md-4 text-center mb-4 mb-md-0">
+                            <div class="delete-product-image-container">
+                                <img src="@photoPath" asp-append-version="true"
+                                     class="delete-product-image" alt="@Model.Name" />
+                                <div class="image-overlay-delete">
+                                    <i class="bi bi-trash overlay-icon-delete"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product Details -->
+                        <div class="col-md-8">
+                            <div class="product-delete-info">
+                                <h3 class="product-name-delete fw-bold text-dark mb-3">@Model.Name</h3>
+
+                                <div class="info-grid-delete">
+                                    <div class="info-item-delete">
+                                        <i class="bi bi-currency-dollar text-primary"></i>
+                                        <div>
+                                            <label>Prix</label>
+                                            <span class="fw-bold">@Model.Price DT</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="info-item-delete">
+                                        <i class="bi bi-box-arrow-in-down text-warning"></i>
+                                        <div>
+                                            <label>Stock</label>
+                                            <span class="fw-bold">@Model.QteStock unités</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="info-item-delete">
+                                        <i class="bi bi-tags text-info"></i>
+                                        <div>
+                                            <label>Catégorie</label>
+                                            <span class="fw-bold">@Model.Category?.CategoryName</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="info-item-delete">
+                                        <i class="bi bi-circle-fill text-@stockClass"></i>
+                                        <div>
+                                            <label>Statut</label>
+                                            <span class="fw-bold">@stockStatus</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Impact Warning -->
+                                <div class="impact-warning mt-4 p-3 bg-light rounded">
+                                    <h6 class="fw-bold text-danger mb-2">
+                                        <i class="bi bi-lightning-charge me-1"></i>Impact de la suppression :
+                                    </h6>
+                                    <ul class="list-unstyled mb-0 small">
+                                        <li><i class="bi bi-dash-circle text-danger me-1"></i>Le produit sera retiré du catalogue</li>
+                                        <li><i class="bi bi-dash-circle text-danger me-1"></i>Toutes les données associées seront perdues</li>
+                                        <li><i class="bi bi-dash-circle text-danger me-1"></i>Action définitive et irréversible</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Delete Form -->
+            <form asp-action="Delete" method="post" class="delete-form">
+                <input type="hidden" asp-for="ProductId" />
+
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <div class="row align-items-center">
+                            <div class="col-md-8">
+                                <h5 class="fw-bold text-dark mb-2">Confirmer la suppression</h5>
+                                <p class="text-muted mb-0">Veuillez confirmer que vous souhaitez supprimer ce produit.</p>
+                            </div>
+                            <div class="col-md-4 text-md-end">
+                                <div class="btn-group-vertical w-100">
+                                    <button type="submit" class="btn btn-danger btn-lg mb-2 delete-confirm-btn">
+                                        <i class="bi bi-trash-fill me-2"></i>Supprimer
+                                    </button>
+                                    <a asp-action="Index" class="btn btn-outline-secondary btn-lg">
+                                        <i class="bi bi-arrow-left me-2"></i>Annuler
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </form>
+
+            <!-- Alternative Actions -->
+            <div class="text-center mt-4">
+                <p class="text-muted">Ou bien</p>
+                <div class="btn-group">
+                    <a asp-action="Edit" asp-route-id="@Model.ProductId" class="btn btn-outline-warning">
+                        <i class="bi bi-pencil me-2"></i>Modifier à la place
+                    </a>
+                    <a asp-action="Details" asp-route-id="@Model.ProductId" class="btn btn-outline-info">
+                        <i class="bi bi-eye me-2"></i>Voir les détails
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    /* Delete Page Styles */
+    .delete-icon {
+        width: 100px;
+        height: 100px;
+        background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto;
+        box-shadow: 0 8px 25px rgba(220, 38, 38, 0.3);
+    }
+
+        .delete-icon i {
+            font-size: 3rem;
+            color: white;
+        }
+
+    .delete-product-image-container {
+        position: relative;
+        border-radius: 16px;
+        overflow: hidden;
+        background: #f8f9fa;
+        cursor: pointer;
+    }
+
+    .delete-product-image {
+        width: 100%;
+        max-height: 200px;
+        object-fit: contain;
+        transition: all 0.3s ease;
+    }
+
+    .image-overlay-delete {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(220, 38, 38, 0.8);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+
+    .delete-product-image-container:hover .image-overlay-delete {
+        opacity: 1;
+    }
+
+    .delete-product-image-container:hover .delete-product-image {
+        transform: scale(1.05);
+    }
+
+    .overlay-icon-delete {
+        font-size: 2rem;
+        color: white;
+    }
+
+    .product-delete-info {
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .product-name-delete {
+        font-size: 1.5rem;
+        border-bottom: 2px solid #e2e8f0;
+        padding-bottom: 1rem;
+    }
+
+    .info-grid-delete {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+        flex: 1;
+    }
+
+    .info-item-delete {
+        display: flex;
+        align-items: center;
+        padding: 1rem;
+        background: #f8fafc;
+        border-radius: 8px;
+        border: 1px solid #e2e8f0;
+    }
+
+        .info-item-delete i {
+            font-size: 1.5rem;
+            margin-right: 1rem;
+            flex-shrink: 0;
+        }
+
+        .info-item-delete label {
+            display: block;
+            font-size: 0.875rem;
+            color: #718096;
+            margin-bottom: 0.25rem;
+        }
+
+        .info-item-delete span {
+            display: block;
+            font-size: 1rem;
+            color: #2d3748;
+        }
+
+    .impact-warning {
+        border-left: 4px solid #dc2626;
+    }
+
+    .delete-confirm-btn {
+        background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
+        border: none;
+        border-radius: 12px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 15px rgba(220, 38, 38, 0.3);
+    }
+
+        .delete-confirm-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(220, 38, 38, 0.4);
+            background: linear-gradient(135deg, #b91c1c 0%, #991b1b 100%);
+        }
+
+    /* Animations */
+    @@keyframes shake {
+        0%, 100% {
+            transform: translateX(0);
+        }
+
+        25% {
+            transform: translateX(-5px);
+        }
+
+        75% {
+            transform: translateX(5px);
+        }
+    }
+
+    .delete-form:hover {
+        animation: shake 0.5s ease-in-out;
+    }
+
+    @@media (max-width: 768px) {
+        .info-grid-delete {
+            grid-template-columns: 1fr;
+        }
+
+        .btn-group {
+            flex-direction: column;
+            width: 100%;
+        }
+
+            .btn-group .btn {
+                margin-bottom: 10px;
+            }
+    }
+</style>
+
+@section Scripts {
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Add confirmation dialog for extra safety
+            const deleteForm = document.querySelector('.delete-form');
+            const deleteButton = document.querySelector('.delete-confirm-btn');
+
+            deleteButton.addEventListener('click', function (e) {
+                const productName = '@Model.Name';
+                const confirmed = confirm(`Êtes-vous ABSOLUMENT sûr de vouloir supprimer "${productName}" ?\n\nCette action est irréversible !`);
+
+                if (!confirmed) {
+                    e.preventDefault();
+                }
+            });
+
+            // Add warning animation
+            const warningAlert = document.querySelector('.alert-danger');
+            warningAlert.style.animation = 'shake 0.5s ease-in-out 1s';
+        });
+    </script>
+}

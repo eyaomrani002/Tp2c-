@@ -1,0 +1,232 @@
+﻿@model WebApplicationTP2.Models.Category
+@{
+    ViewData["Title"] = "Détails de la catégorie";
+}
+
+<div class="container-fluid py-4">
+    <div class="row justify-content-center">
+        <div class="col-xl-6 col-lg-8">
+            <!-- Header -->
+            <div class="d-flex justify-content-between align-items-center mb-5">
+                <div>
+                    <h1 class="display-5 fw-bold text-gradient mb-2">Détails de la catégorie</h1>
+                    <p class="text-muted fs-5">Informations complètes de la catégorie</p>
+                </div>
+                <a asp-action="Index" class="btn btn-outline-secondary btn-lg">
+                    <i class="bi bi-arrow-left me-2"></i>Retour
+                </a>
+            </div>
+
+            <!-- Details Card -->
+            <div class="card border-0 shadow-lg details-card">
+                <div class="card-header bg-transparent border-0 pb-0">
+                    <div class="category-header text-center mb-4">
+                        <div class="category-icon-large bg-primary mx-auto mb-3">
+                            <i class="bi bi-tag text-white"></i>
+                        </div>
+                        <h2 class="category-title fw-bold text-dark mb-2">@Model.CategoryName</h2>
+                        <span class="badge bg-light text-dark fs-6">Catégorie #@Model.CategoryId</span>
+                    </div>
+                </div>
+
+                <div class="card-body">
+                    <!-- Category Information -->
+                    <div class="details-section mb-5">
+                        <h5 class="section-title mb-4">
+                            <i class="bi bi-info-circle me-2 text-primary"></i>Informations de la catégorie
+                        </h5>
+
+                        <div class="details-grid">
+                            <div class="detail-item">
+                                <div class="detail-icon bg-primary">
+                                    <i class="bi bi-hash text-white"></i>
+                                </div>
+                                <div class="detail-content">
+                                    <label class="detail-label">ID de la catégorie</label>
+                                    <span class="detail-value">#@Model.CategoryId</span>
+                                </div>
+                            </div>
+
+                            <div class="detail-item">
+                                <div class="detail-icon bg-success">
+                                    <i class="bi bi-tag text-white"></i>
+                                </div>
+                                <div class="detail-content">
+                                    <label class="detail-label">Nom de la catégorie</label>
+                                    <span class="detail-value">@Model.CategoryName</span>
+                                </div>
+                            </div>
+
+                            <div class="detail-item">
+                                <div class="detail-icon bg-info">
+                                    <i class="bi bi-box-seam text-white"></i>
+                                </div>
+                                <div class="detail-content">
+                                    <label class="detail-label">Produits associés</label>
+                                    <span class="detail-value">@(ViewBag.ProductCount ?? 0) produits</span>
+                                </div>
+                            </div>
+
+                            <div class="detail-item">
+                                <div class="detail-icon bg-warning">
+                                    <i class="bi bi-calendar text-white"></i>
+                                </div>
+                                <div class="detail-content">
+                                    <label class="detail-label">Statut</label>
+                                    <span class="detail-value">Active</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="action-buttons-section pt-4 border-top">
+                        <div class="d-flex flex-wrap gap-3 justify-content-center">
+                            <a asp-action="Edit" asp-route-id="@Model.CategoryId"
+                               class="btn btn-warning btn-lg px-4 py-2 action-btn">
+                                <i class="bi bi-pencil-square me-2"></i>Modifier
+                            </a>
+                            <a asp-action="Delete" asp-route-id="@Model.CategoryId"
+                               class="btn btn-outline-danger btn-lg px-4 py-2 action-btn">
+                                <i class="bi bi-trash me-2"></i>Supprimer
+                            </a>
+                            <a asp-action="Index"
+                               class="btn btn-outline-secondary btn-lg px-4 py-2 action-btn">
+                                <i class="bi bi-list-ul me-2"></i>Toutes les catégories
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .text-gradient {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+
+    .details-card {
+        border-radius: 20px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .category-header {
+        padding: 2rem 0;
+    }
+
+    .category-icon-large {
+        width: 80px;
+        height: 80px;
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2rem;
+    }
+
+    .category-title {
+        font-size: 2.2rem;
+        line-height: 1.2;
+    }
+
+    .section-title {
+        color: #2d3748;
+        font-weight: 600;
+        border-bottom: 2px solid #e2e8f0;
+        padding-bottom: 0.5rem;
+    }
+
+    .details-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1.5rem;
+    }
+
+    .detail-item {
+        display: flex;
+        align-items: center;
+        padding: 1.5rem;
+        background: #f8fafc;
+        border-radius: 12px;
+        transition: all 0.3s ease;
+        border: 1px solid #e2e8f0;
+    }
+
+        .detail-item:hover {
+            background: white;
+            border-color: #cbd5e0;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+    .detail-icon {
+        width: 50px;
+        height: 50px;
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.3rem;
+        margin-right: 1rem;
+        flex-shrink: 0;
+    }
+
+    .detail-content {
+        flex: 1;
+    }
+
+    .detail-label {
+        display: block;
+        font-size: 0.875rem;
+        color: #718096;
+        font-weight: 500;
+        margin-bottom: 0.25rem;
+    }
+
+    .detail-value {
+        display: block;
+        font-size: 1.1rem;
+        color: #2d3748;
+        font-weight: 600;
+    }
+
+    .action-buttons-section {
+        background: #f8fafc;
+        margin: 0 -2rem -2rem -2rem;
+        padding: 2rem;
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+    }
+
+    .action-btn {
+        border-radius: 12px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        flex: 1;
+        min-width: 200px;
+    }
+
+        .action-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+        }
+
+    @@media (max-width: 768px) {
+        .category-title {
+            font-size: 1.8rem;
+        }
+
+        .details-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .action-btn {
+            min-width: 100%;
+        }
+    }
+</style>

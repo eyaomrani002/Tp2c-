@@ -1,0 +1,215 @@
+﻿@model WebApplicationTP2.Models.Category
+
+@{
+    ViewData["Title"] = "Modifier la catégorie";
+}
+
+<div class="container-fluid py-4">
+    <div class="row justify-content-center">
+        <div class="col-xl-6 col-lg-8">
+            <!-- Header -->
+            <div class="d-flex justify-content-between align-items-center mb-5">
+                <div>
+                    <h1 class="display-5 fw-bold text-gradient mb-2">Modifier la catégorie</h1>
+                    <p class="text-muted fs-5">Mettez à jour les informations de la catégorie</p>
+                </div>
+                <a asp-action="Index" class="btn btn-outline-secondary btn-lg">
+                    <i class="bi bi-arrow-left me-2"></i>Retour
+                </a>
+            </div>
+
+            <!-- Form Card -->
+            <div class="card border-0 shadow-lg form-card">
+                <div class="card-body p-5">
+                    <form asp-action="Edit" class="needs-validation" novalidate>
+                        <input type="hidden" asp-for="CategoryId" />
+
+                        <!-- Category Name -->
+                        <div class="form-group-modern mb-4">
+                            <label asp-for="CategoryName" class="form-label-modern">
+                                <i class="bi bi-tag me-2"></i>Nom de la catégorie
+                            </label>
+                            <div class="input-group-modern">
+                                <input asp-for="CategoryName" class="form-control-modern"
+                                       placeholder="Entrez le nom de la catégorie" />
+                                <i class="bi bi-tags input-icon"></i>
+                            </div>
+                            <span asp-validation-for="CategoryName" class="validation-message"></span>
+                        </div>
+
+                        <!-- Category ID Display -->
+                        <div class="info-display mb-4">
+                            <div class="info-item-edit">
+                                <i class="bi bi-hash info-icon-edit"></i>
+                                <div class="info-content-edit">
+                                    <label>ID de la catégorie</label>
+                                    <span class="fw-bold text-primary">#@Model.CategoryId</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="form-group-modern mt-5 pt-4 border-top">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <a asp-action="Index" class="btn btn-outline-secondary btn-lg px-4">
+                                    <i class="bi bi-x-circle me-2"></i>Annuler
+                                </a>
+                                <div class="btn-group">
+                                    <a asp-action="Details" asp-route-id="@Model.CategoryId"
+                                       class="btn btn-outline-info btn-lg px-4">
+                                        <i class="bi bi-eye me-2"></i>Voir détails
+                                    </a>
+                                    <button type="submit" class="btn btn-warning btn-lg px-5 py-3 submit-btn">
+                                        <i class="bi bi-check-circle me-2"></i>Mettre à jour
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .text-gradient {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+
+    .form-card {
+        border-radius: 20px;
+        background: white;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .form-group-modern {
+        position: relative;
+    }
+
+    .form-label-modern {
+        font-weight: 600;
+        color: #2d3748;
+        margin-bottom: 8px;
+        display: block;
+        font-size: 1rem;
+    }
+
+    .input-group-modern {
+        position: relative;
+    }
+
+    .form-control-modern {
+        width: 100%;
+        padding: 14px 50px 14px 16px;
+        border: 2px solid #e2e8f0;
+        border-radius: 12px;
+        background: #f8fafc;
+        font-size: 1rem;
+        transition: all 0.3s ease;
+        height: 52px;
+    }
+
+        .form-control-modern:focus {
+            outline: none;
+            border-color: #667eea;
+            background: white;
+            box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.1);
+            transform: translateY(-1px);
+        }
+
+    .input-icon {
+        position: absolute;
+        right: 16px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: #a0aec0;
+        font-size: 1.1rem;
+    }
+
+    .validation-message {
+        display: block;
+        margin-top: 6px;
+        font-size: 0.875rem;
+        color: #e53e3e;
+        font-weight: 500;
+    }
+
+    .info-display {
+        background: #f8fafc;
+        border-radius: 12px;
+        padding: 1.5rem;
+    }
+
+    .info-item-edit {
+        display: flex;
+        align-items: center;
+    }
+
+    .info-icon-edit {
+        font-size: 1.5rem;
+        color: #667eea;
+        margin-right: 1rem;
+        width: 40px;
+        text-align: center;
+    }
+
+    .info-content-edit label {
+        display: block;
+        font-size: 0.875rem;
+        color: #718096;
+        margin-bottom: 0.25rem;
+    }
+
+    .info-content-edit span {
+        display: block;
+        font-size: 1.1rem;
+        color: #2d3748;
+    }
+
+    .submit-btn {
+        background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+        border: none;
+        border-radius: 12px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 15px rgba(245, 158, 11, 0.3);
+        color: white;
+    }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(245, 158, 11, 0.4);
+            color: white;
+        }
+
+    @@media (max-width: 768px) {
+        .btn-group {
+            flex-direction: column;
+            width: 100%;
+        }
+
+            .btn-group .btn {
+                margin-bottom: 10px;
+            }
+    }
+</style>
+
+@section Scripts {
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Form validation
+            const form = document.querySelector('.needs-validation');
+            form.addEventListener('submit', function (event) {
+                if (!form.checkValidity()) {
+                    event.preventDefault();
+                    event.stopPropagation();
+                }
+                form.classList.add('was-validated');
+            }, false);
+        });
+    </script>
+}

@@ -1,0 +1,266 @@
+﻿@model WebApplicationTP2.Models.Category
+@{
+    ViewData["Title"] = "Supprimer la catégorie";
+}
+
+<div class="container-fluid py-4">
+    <div class="row justify-content-center">
+        <div class="col-xl-6 col-lg-8">
+            <!-- Header -->
+            <div class="text-center mb-5">
+                <div class="delete-icon mb-4">
+                    <i class="bi bi-exclamation-triangle"></i>
+                </div>
+                <h1 class="display-5 fw-bold text-danger mb-3">Supprimer la catégorie</h1>
+                <p class="text-muted fs-5">Cette action est irréversible</p>
+            </div>
+
+            <!-- Warning Alert -->
+            <div class="alert alert-danger border-0 shadow-sm mb-5">
+                <div class="d-flex align-items-center">
+                    <i class="bi bi-exclamation-octagon-fill me-3 fs-4"></i>
+                    <div>
+                        <h5 class="alert-heading mb-2">Attention !</h5>
+                        <p class="mb-0">La suppression de cette catégorie affectera tous les produits qui y sont associés.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category Summary Card -->
+            <div class="card border-0 shadow-lg mb-5">
+                <div class="card-header bg-danger text-white py-3">
+                    <h4 class="mb-0"><i class="bi bi-tags me-2"></i>Catégorie à supprimer</h4>
+                </div>
+                <div class="card-body p-4">
+                    <div class="row align-items-center">
+                        <!-- Category Icon -->
+                        <div class="col-md-3 text-center mb-3 mb-md-0">
+                            <div class="delete-category-icon bg-danger">
+                                <i class="bi bi-tag text-white"></i>
+                            </div>
+                        </div>
+
+                        <!-- Category Details -->
+                        <div class="col-md-9">
+                            <h3 class="category-name-delete fw-bold text-dark mb-3">@Model.CategoryName</h3>
+
+                            <div class="category-delete-info">
+                                <div class="info-item-delete">
+                                    <i class="bi bi-hash text-primary"></i>
+                                    <div>
+                                        <label>ID Catégorie</label>
+                                        <span class="fw-bold">#@Model.CategoryId</span>
+                                    </div>
+                                </div>
+
+                                <div class="info-item-delete">
+                                    <i class="bi bi-box-seam text-warning"></i>
+                                    <div>
+                                        <label>Produits associés</label>
+                                        <span class="fw-bold text-danger">@(ViewBag.ProductCount ?? 0) produits</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Impact Warning -->
+                            <div class="impact-warning mt-4 p-3 bg-light rounded">
+                                <h6 class="fw-bold text-danger mb-2">
+                                    <i class="bi bi-lightning-charge me-1"></i>Impact de la suppression :
+                                </h6>
+                                <ul class="list-unstyled mb-0 small">
+                                    <li><i class="bi bi-dash-circle text-danger me-1"></i>Tous les produits de cette catégorie seront affectés</li>
+                                    <li><i class="bi bi-dash-circle text-danger me-1"></i>La catégorie sera définitivement supprimée</li>
+                                    <li><i class="bi bi-dash-circle text-danger me-1"></i>Action irréversible</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Delete Form -->
+            <form asp-action="Delete" method="post" class="delete-form">
+                <input type="hidden" asp-for="CategoryId" />
+
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <div class="row align-items-center">
+                            <div class="col-md-8">
+                                <h5 class="fw-bold text-dark mb-2">Confirmer la suppression</h5>
+                                <p class="text-muted mb-0">Veuillez confirmer la suppression de cette catégorie.</p>
+                            </div>
+                            <div class="col-md-4 text-md-end">
+                                <div class="btn-group-vertical w-100">
+                                    <button type="submit" class="btn btn-danger btn-lg mb-2 delete-confirm-btn">
+                                        <i class="bi bi-trash-fill me-2"></i>Supprimer
+                                    </button>
+                                    <a asp-action="Index" class="btn btn-outline-secondary btn-lg">
+                                        <i class="bi bi-arrow-left me-2"></i>Annuler
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </form>
+
+            <!-- Alternative Actions -->
+            <div class="text-center mt-4">
+                <p class="text-muted">Ou bien</p>
+                <div class="btn-group">
+                    <a asp-action="Edit" asp-route-id="@Model.CategoryId" class="btn btn-outline-warning">
+                        <i class="bi bi-pencil me-2"></i>Modifier à la place
+                    </a>
+                    <a asp-action="Details" asp-route-id="@Model.CategoryId" class="btn btn-outline-info">
+                        <i class="bi bi-eye me-2"></i>Voir les détails
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .delete-icon {
+        width: 100px;
+        height: 100px;
+        background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto;
+        box-shadow: 0 8px 25px rgba(220, 38, 38, 0.3);
+    }
+
+        .delete-icon i {
+            font-size: 3rem;
+            color: white;
+        }
+
+    .delete-category-icon {
+        width: 80px;
+        height: 80px;
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2rem;
+        margin: 0 auto;
+    }
+
+    .category-name-delete {
+        font-size: 1.8rem;
+        border-bottom: 2px solid #e2e8f0;
+        padding-bottom: 1rem;
+    }
+
+    .category-delete-info {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .info-item-delete {
+        display: flex;
+        align-items: center;
+        padding: 1rem;
+        background: #f8fafc;
+        border-radius: 8px;
+        border: 1px solid #e2e8f0;
+    }
+
+        .info-item-delete i {
+            font-size: 1.5rem;
+            margin-right: 1rem;
+            flex-shrink: 0;
+        }
+
+        .info-item-delete label {
+            display: block;
+            font-size: 0.875rem;
+            color: #718096;
+            margin-bottom: 0.25rem;
+        }
+
+        .info-item-delete span {
+            display: block;
+            font-size: 1rem;
+            color: #2d3748;
+        }
+
+    .impact-warning {
+        border-left: 4px solid #dc2626;
+    }
+
+    .delete-confirm-btn {
+        background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
+        border: none;
+        border-radius: 12px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 15px rgba(220, 38, 38, 0.3);
+    }
+
+        .delete-confirm-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(220, 38, 38, 0.4);
+            background: linear-gradient(135deg, #b91c1c 0%, #991b1b 100%);
+        }
+
+    @@keyframes shake {
+        0%, 100% {
+            transform: translateX(0);
+        }
+
+        25% {
+            transform: translateX(-5px);
+        }
+
+        75% {
+            transform: translateX(5px);
+        }
+    }
+
+    .delete-form:hover {
+        animation: shake 0.5s ease-in-out;
+    }
+
+    @@media (max-width: 768px) {
+        .btn-group {
+            flex-direction: column;
+            width: 100%;
+        }
+
+            .btn-group .btn {
+                margin-bottom: 10px;
+            }
+    }
+</style>
+
+@section Scripts {
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const deleteForm = document.querySelector('.delete-form');
+            const deleteButton = document.querySelector('.delete-confirm-btn');
+
+            deleteButton.addEventListener('click', function (e) {
+                const categoryName = '@Model.CategoryName';
+                const productCount = @(ViewBag.ProductCount ?? 0);
+                let message = `Êtes-vous ABSOLUMENT sûr de vouloir supprimer la catégorie "${categoryName}" ?\n\n`;
+
+                if (productCount > 0) {
+                    message += `⚠️ ATTENTION: ${productCount} produit(s) seront affectés !\n\n`;
+                }
+
+                message += `Cette action est irréversible !`;
+
+                const confirmed = confirm(message);
+
+                if (!confirmed) {
+                    e.preventDefault();
+                }
+            });
+        });
+    </script>
+}

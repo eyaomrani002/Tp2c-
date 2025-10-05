@@ -1,0 +1,404 @@
+﻿@model WebApplicationTP2.ViewModels.EditViewModel
+@{
+    ViewData["Title"] = "Modifier un produit";
+    var currentImagePath = "~/images/" + (Model.ExistingImagePath ?? "noimage.jpg");
+}
+
+<div class="container-fluid py-4">
+    <div class="row justify-content-center">
+        <div class="col-xl-8 col-lg-10">
+            <!-- Header -->
+            <div class="d-flex justify-content-between align-items-center mb-5">
+                <div>
+                    <h1 class="display-5 fw-bold text-gradient mb-2">Modifier le produit</h1>
+                    <p class="text-muted fs-5">Mettez à jour les informations du produit</p>
+                </div>
+                <a asp-action="Index" class="btn btn-outline-secondary btn-lg">
+                    <i class="bi bi-arrow-left me-2"></i>Retour
+                </a>
+            </div>
+
+            <!-- Form Card -->
+            <div class="card border-0 shadow-lg form-card">
+                <div class="card-body p-5">
+                    <form asp-action="Edit" enctype="multipart/form-data" method="post" class="needs-validation" novalidate>
+                        <input asp-for="ProductId" type="hidden" />
+                        <input asp-for="ExistingImagePath" type="hidden" />
+
+                        <div class="row">
+                            <!-- Left Column - Form Fields -->
+                            <div class="col-lg-6">
+                                <!-- Product Name -->
+                                <div class="form-group-modern mb-4">
+                                    <label asp-for="Name" class="form-label-modern">
+                                        <i class="bi bi-tag me-2"></i>Nom du produit
+                                    </label>
+                                    <div class="input-group-modern">
+                                        <input asp-for="Name" class="form-control-modern"
+                                               placeholder="Entrez le nom du produit" />
+                                        <i class="bi bi-box input-icon"></i>
+                                    </div>
+                                    <span asp-validation-for="Name" class="validation-message"></span>
+                                </div>
+
+                                <!-- Price -->
+                                <div class="form-group-modern mb-4">
+                                    <label asp-for="Price" class="form-label-modern">
+                                        <i class="bi bi-currency-dollar me-2"></i>Prix
+                                    </label>
+                                    <div class="input-group-modern">
+                                        <input asp-for="Price" class="form-control-modern"
+                                               type="number" step="0.01"
+                                               placeholder="0.00" />
+                                        <span class="input-currency">DT</span>
+                                    </div>
+                                    <span asp-validation-for="Price" class="validation-message"></span>
+                                </div>
+
+                                <!-- Quantity -->
+                                <div class="form-group-modern mb-4">
+                                    <label asp-for="QteStock" class="form-label-modern">
+                                        <i class="bi bi-box-arrow-in-down me-2"></i>Quantité en stock
+                                    </label>
+                                    <div class="input-group-modern">
+                                        <input asp-for="QteStock" class="form-control-modern"
+                                               type="number"
+                                               placeholder="0" />
+                                        <i class="bi bi-hash input-icon"></i>
+                                    </div>
+                                    <span asp-validation-for="QteStock" class="validation-message"></span>
+                                </div>
+
+                                <!-- Category -->
+                                <div class="form-group-modern mb-4">
+                                    <label asp-for="CategoryId" class="form-label-modern">
+                                        <i class="bi bi-tags me-2"></i>Catégorie
+                                    </label>
+                                    <div class="input-group-modern">
+                                        <select asp-for="CategoryId" class="form-control-modern select-modern"
+                                                asp-items="ViewBag.CategoryId">
+                                            <option value="">Sélectionnez une catégorie</option>
+                                        </select>
+                                        <i class="bi bi-chevron-down input-icon"></i>
+                                    </div>
+                                    <span asp-validation-for="CategoryId" class="validation-message"></span>
+                                </div>
+                            </div>
+
+                            <!-- Right Column - Image -->
+                            <div class="col-lg-6">
+                                <!-- Current Image -->
+                                <div class="current-image-section mb-4">
+                                    <label class="form-label-modern">
+                                        <i class="bi bi-image me-2"></i>Image actuelle
+                                    </label>
+                                    <div class="current-image-card text-center p-4">
+                                        <img src="@currentImagePath" asp-append-version="true"
+                                             class="current-product-image mb-3"
+                                             id="currentImage"
+                                             alt="Image actuelle" />
+                                        <p class="text-muted mb-0">Image actuelle du produit</p>
+                                    </div>
+                                </div>
+
+                                <!-- New Image Upload -->
+                                <div class="form-group-modern">
+                                    <label asp-for="ImagePath" class="form-label-modern">
+                                        <i class="bi bi-camera me-2"></i>Changer l'image
+                                    </label>
+
+                                    <div class="file-upload-card">
+                                        <input asp-for="ImagePath" class="file-input"
+                                               id="imageUpload"
+                                               accept="image/*" />
+                                        <label for="imageUpload" class="file-upload-label">
+                                            <div class="file-upload-content">
+                                                <i class="bi bi-cloud-arrow-up upload-icon"></i>
+                                                <h5 class="upload-title">Glissez-déposez une nouvelle image</h5>
+                                                <p class="upload-subtitle">ou cliquez pour parcourir</p>
+                                                <span class="upload-formats">PNG, JPG, JPEG jusqu'à 5MB</span>
+                                            </div>
+                                        </label>
+                                        <div class="file-preview" id="filePreview"></div>
+                                    </div>
+                                    <span asp-validation-for="ImagePath" class="validation-message"></span>
+                                </div>
+
+                                <!-- New Image Preview -->
+                                <div class="image-preview-container mt-4" id="imagePreviewContainer">
+                                    <div class="preview-placeholder">
+                                        <i class="bi bi-image preview-icon"></i>
+                                        <p class="preview-text">Aperçu de la nouvelle image</p>
+                                    </div>
+                                    <img id="imagePreview" class="preview-image" style="display: none;" />
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="form-group-modern mt-5 pt-4 border-top">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <a asp-action="Index" class="btn btn-outline-secondary btn-lg px-4">
+                                    <i class="bi bi-x-circle me-2"></i>Annuler
+                                </a>
+                                <div class="btn-group">
+                                    <a asp-action="Details" asp-route-id="@Model.ProductId"
+                                       class="btn btn-outline-info btn-lg px-4">
+                                        <i class="bi bi-eye me-2"></i>Voir détails
+                                    </a>
+                                    <button type="submit" class="btn btn-warning btn-lg px-5 py-3 submit-btn">
+                                        <i class="bi bi-check-circle me-2"></i>Mettre à jour
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    /* Modern Form Styles */
+    .text-gradient {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+
+    .form-card {
+        border-radius: 20px;
+        background: white;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .current-image-card {
+        border: 2px solid #e2e8f0;
+        border-radius: 12px;
+        background: #f8fafc;
+    }
+
+    .current-product-image {
+        max-width: 100%;
+        max-height: 200px;
+        border-radius: 8px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .form-group-modern {
+        position: relative;
+    }
+
+    .form-label-modern {
+        font-weight: 600;
+        color: #2d3748;
+        margin-bottom: 8px;
+        display: block;
+        font-size: 1rem;
+    }
+
+    .input-group-modern {
+        position: relative;
+    }
+
+    .form-control-modern {
+        width: 100%;
+        padding: 14px 50px 14px 16px;
+        border: 2px solid #e2e8f0;
+        border-radius: 12px;
+        background: #f8fafc;
+        font-size: 1rem;
+        transition: all 0.3s ease;
+        height: 52px;
+    }
+
+        .form-control-modern:focus {
+            outline: none;
+            border-color: #667eea;
+            background: white;
+            box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.1);
+            transform: translateY(-1px);
+        }
+
+    .input-icon {
+        position: absolute;
+        right: 16px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: #a0aec0;
+        font-size: 1.1rem;
+    }
+
+    .input-currency {
+        position: absolute;
+        right: 16px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: #667eea;
+        font-weight: 600;
+        background: rgba(102, 126, 234, 0.1);
+        padding: 4px 8px;
+        border-radius: 6px;
+        font-size: 0.9rem;
+    }
+
+    .select-modern {
+        appearance: none;
+        cursor: pointer;
+    }
+
+    .validation-message {
+        display: block;
+        margin-top: 6px;
+        font-size: 0.875rem;
+        color: #e53e3e;
+        font-weight: 500;
+    }
+
+    /* File Upload Styles */
+    .file-upload-card {
+        border: 2px dashed #cbd5e0;
+        border-radius: 12px;
+        padding: 0;
+        background: #fafafa;
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+    }
+
+        .file-upload-card:hover {
+            border-color: #667eea;
+            background: #f7faff;
+        }
+
+    .file-input {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        opacity: 0;
+        cursor: pointer;
+    }
+
+    .file-upload-label {
+        display: block;
+        padding: 2rem;
+        text-align: center;
+        cursor: pointer;
+        margin: 0;
+    }
+
+    .upload-icon {
+        font-size: 2.5rem;
+        color: #667eea;
+        margin-bottom: 1rem;
+    }
+
+    .upload-title {
+        color: #2d3748;
+        font-weight: 600;
+        margin-bottom: 0.5rem;
+        font-size: 1.1rem;
+    }
+
+    .upload-subtitle {
+        color: #718096;
+        margin-bottom: 1rem;
+    }
+
+    .upload-formats {
+        color: #a0aec0;
+        font-size: 0.875rem;
+    }
+
+    /* Image Preview */
+    .image-preview-container {
+        border: 2px solid #e2e8f0;
+        border-radius: 12px;
+        padding: 1.5rem;
+        background: #f8fafc;
+        text-align: center;
+        min-height: 150px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .preview-image {
+        max-width: 100%;
+        max-height: 150px;
+        border-radius: 8px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Submit Button */
+    .submit-btn {
+        background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+        border: none;
+        border-radius: 12px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 15px rgba(245, 158, 11, 0.3);
+        color: white;
+    }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(245, 158, 11, 0.4);
+            color: white;
+        }
+
+    @@media (max-width: 768px) {
+        .btn-group {
+            flex-direction: column;
+            width: 100%;
+        }
+
+            .btn-group .btn {
+                margin-bottom: 10px;
+            }
+    }
+</style>
+
+@section Scripts {
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const imageUpload = document.getElementById('imageUpload');
+            const imagePreview = document.getElementById('imagePreview');
+            const currentImage = document.getElementById('currentImage');
+            const filePreview = document.getElementById('filePreview');
+            const previewPlaceholder = document.querySelector('.preview-placeholder');
+
+            // File upload change event
+            imageUpload.addEventListener('change', function (e) {
+                const file = e.target.files[0];
+                if (file) {
+                    // Show file name
+                    filePreview.innerHTML = `<i class="bi bi-check-circle-fill text-success me-2"></i>${file.name}`;
+
+                    // Show image preview
+                    const reader = new FileReader();
+                    reader.onload = function (e) {
+                        imagePreview.src = e.target.result;
+                        imagePreview.style.display = 'block';
+                        previewPlaceholder.style.display = 'none';
+                    };
+                    reader.readAsDataURL(file);
+                }
+            });
+
+            // Form validation
+            const form = document.querySelector('.needs-validation');
+            form.addEventListener('submit', function (event) {
+                if (!form.checkValidity()) {
+                    event.preventDefault();
+                    event.stopPropagation();
+                }
+                form.classList.add('was-validated');
+            }, false);
+        });
+    </script>
+}
