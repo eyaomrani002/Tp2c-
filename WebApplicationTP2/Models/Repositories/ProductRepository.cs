@@ -44,6 +44,23 @@ namespace WebApplicationTP2.Models.Repositories
             }
         }
 
+
+        public IQueryable<Product> GetAllProducts()
+        {
+            return _context.Products.Include(p => p.Category);
+        }
+
+        public IQueryable<Product> GetProductsByCategory(int? categoryId)
+        {
+            var query = _context.Products.Include(p => p.Category).AsQueryable();
+
+            if (categoryId.HasValue)
+            {
+                query = query.Where(p => p.CategoryId == categoryId.Value);
+            }
+
+            return query;
+        }
         public IList<Product> GetProductsByCategID(int? categId) =>
             _context.Products.Where(p => p.CategoryId == categId).Include(p => p.Category).ToList();
 

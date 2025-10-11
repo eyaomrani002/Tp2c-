@@ -237,6 +237,104 @@ namespace WebApplicationTP2.Migrations
                     b.ToTable("Categories");
                 });
 
+            modelBuilder.Entity("WebApplicationTP2.Models.Commande", b =>
+                {
+                    b.Property<int>("CommandeId")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("CommandeId"));
+
+                    b.Property<int>("PanierId")
+                        .HasColumnType("int");
+
+                    b.HasKey("CommandeId");
+
+                    b.HasIndex("PanierId");
+
+                    b.ToTable("Commandes");
+                });
+
+            modelBuilder.Entity("WebApplicationTP2.Models.Order", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Address")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("CustomerName")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Email")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<DateTime>("OrderDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<float>("TotalAmount")
+                        .HasColumnType("real");
+
+                    b.Property<string>("UserId")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Orders");
+                });
+
+            modelBuilder.Entity("WebApplicationTP2.Models.OrderItem", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<int>("OrderId")
+                        .HasColumnType("int");
+
+                    b.Property<float>("Price")
+                        .HasColumnType("real");
+
+                    b.Property<string>("ProductName")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<int>("Quantity")
+                        .HasColumnType("int");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("OrderId");
+
+                    b.ToTable("OrderItems");
+                });
+
+            modelBuilder.Entity("WebApplicationTP2.Models.Panier", b =>
+                {
+                    b.Property<int>("PanierId")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("PanierId"));
+
+                    b.Property<string>("UserId")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("PanierId");
+
+                    b.ToTable("Paniers");
+                });
+
             modelBuilder.Entity("WebApplicationTP2.Models.Product", b =>
                 {
                     b.Property<int>("ProductId")
@@ -321,6 +419,28 @@ namespace WebApplicationTP2.Migrations
                         .IsRequired();
                 });
 
+            modelBuilder.Entity("WebApplicationTP2.Models.Commande", b =>
+                {
+                    b.HasOne("WebApplicationTP2.Models.Panier", "Panier")
+                        .WithMany()
+                        .HasForeignKey("PanierId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Panier");
+                });
+
+            modelBuilder.Entity("WebApplicationTP2.Models.OrderItem", b =>
+                {
+                    b.HasOne("WebApplicationTP2.Models.Order", "Order")
+                        .WithMany("Items")
+                        .HasForeignKey("OrderId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Order");
+                });
+
             modelBuilder.Entity("WebApplicationTP2.Models.Product", b =>
                 {
                     b.HasOne("WebApplicationTP2.Models.Category", "Category")
@@ -335,6 +455,11 @@ namespace WebApplicationTP2.Migrations
             modelBuilder.Entity("WebApplicationTP2.Models.Category", b =>
                 {
                     b.Navigation("Products");
+                });
+
+            modelBuilder.Entity("WebApplicationTP2.Models.Order", b =>
+                {
+                    b.Navigation("Items");
                 });
 #pragma warning restore 612, 618
         }

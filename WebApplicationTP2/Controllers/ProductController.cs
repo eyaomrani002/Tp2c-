@@ -4,6 +4,7 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Rendering;
 using WebApplicationTP2.Models;
 using WebApplicationTP2.Models.Repositories;
+using WebApplicationTP2.Models.ViewModels;
 using WebApplicationTP2.ViewModels;
 
 namespace WebApplicationTP2.Controllers
@@ -23,9 +24,48 @@ namespace WebApplicationTP2.Controllers
         }
 
         // ✅ Accessible à tous (même non connectés)
+        // Modifier la méthode Index dans ProductController
         [AllowAnonymous]
-        public IActionResult Index() => View(_productRepo.GetAll());
+        public IActionResult Index(int? categoryId, int page = 1)
+        {
+            int pageSize = 6; // Nombre de produits par page
 
+            // Récupérer les catégories pour le menu latéral
+            var categories = _categoryRepo.GetAll();
+            ViewData["Categories"] = categories;
+
+            // Récupérer les produits en fonction de la catégorie
+            IQueryable<Product> productsQuery;
+            if (categoryId.HasValue)
+            {
+                productsQuery = _productRepo.GetProductsByCategory(categoryId);
+            }
+            else
+            {
+                productsQuery = _productRepo.GetAllProducts();
+            }
+
+            // Pagination
+            var totalProducts = productsQuery.Count();
+            var totalPages = (int)Math.Ceiling((double)totalProducts / pageSize);
+
+            var products = productsQuery
+                .OrderBy(p => p.Name)
+                .Skip((page - 1) * pageSize)
+                .Take(pageSize)
+                .ToList();
+
+            var viewModel = new ProduitPaginationViewModel
+            {
+                Products = products,
+                PageActuelle = page,
+                TotalPages = totalPages,
+                CategoryId = categoryId,
+                Categories = categories.ToList()
+            };
+
+            return View(viewModel);
+        }
         // ✅ Accessible à tous (même non connectés)
         [AllowAnonymous]
         public IActionResult Details(int id)

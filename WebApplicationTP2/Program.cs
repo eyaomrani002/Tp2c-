@@ -15,7 +15,8 @@ builder.Services.AddDbContextPool<AppDbContext>(options =>
 // Configuration des repositories
 builder.Services.AddScoped<IProductRepository, ProductRepository>();
 builder.Services.AddScoped<ICategoryRepository, CategoryRepository>();
-
+// Dans Program.cs, ajouter ces lignes :
+builder.Services.AddScoped<IOrderRepository, OrderRepository>();
 // Configuration d'Identity avec options personnalisées
 builder.Services.AddIdentity<IdentityUser, IdentityRole>(options =>
 {

@@ -16,7 +16,7 @@ namespace WebApplicationTP2.Models
         public int QteStock { get; set; }
         public int CategoryId { get; set; }
         public Category Category { get; set; }
-        
+
         [Required]
         [Display(Name = "Image :")]
         public string Image { get; set; }

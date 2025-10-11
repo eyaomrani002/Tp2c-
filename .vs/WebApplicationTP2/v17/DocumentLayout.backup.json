@@ -3,24 +3,192 @@
   "WorkspaceRootPath": "F:\\GNLT11\\.net\\WebApplicationTP2\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\shared\\_categoriesmenu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\shared\\_categoriesmenu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\models\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\models\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\models\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\models\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\viewmodels\\produitpaginationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\viewmodels\\produitpaginationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\viewmodels\\editroleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\viewmodels\\editroleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\migrations\\20251010195757_addpanierandordertables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\migrations\\20251010195757_addpanierandordertables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\panier\\confirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\panier\\confirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\panier\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\panier\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\panier\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\panier\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\controllers\\paniercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\controllers\\paniercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\models\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\models\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\models\\repositories\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\models\\repositories\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\viewmodels\\orderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\viewmodels\\orderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\models\\help\\listecart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\models\\help\\listecart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\models\\help\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\models\\help\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\models\\commande.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\models\\commande.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\models\\panier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\models\\panier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\shared\\_productcards.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\shared\\_productcards.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\viewmodels\\createroleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\viewmodels\\createroleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\models\\repositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\models\\repositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\models\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\models\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
       "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\wwwroot\\js\\monscript.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\wwwroot\\js\\monscript.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\admin\\editusersinrole.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -39,24 +207,12 @@
       "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\admin\\createrole.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\viewmodels\\userroleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\viewmodels\\userroleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\viewmodels\\editroleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\viewmodels\\editroleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\viewmodels\\editviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\viewmodels\\editviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\viewmodels\\createroleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\viewmodels\\createroleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\viewmodels\\createviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -67,28 +223,8 @@
       "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\viewmodels\\createroleviewmodel\\createrole.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\models\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\models\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\models\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\models\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\models\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\models\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -103,10 +239,6 @@
       "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\category\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\category\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
@@ -117,14 +249,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\migrations\\20251005173021_majidentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\migrations\\20251005173021_majidentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\shared\\_productcards.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\shared\\_productcards.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -143,67 +267,11 @@
       "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\models\\repositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\models\\repositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|solutionrelative:webapplicationtp2\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BBEB3AD3-726F-4B64-82AF-8D5A4114CD9F}|WebApplicationTP2\\WebApplicationTP2.csproj|f:\\gnlt11\\.net\\webapplicationtp2\\webapplicationtp2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
@@ -224,151 +292,103 @@
           "SelectedChildIndex": 1,
           "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ProductController.cs",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Controllers\\ProductController.cs",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Controllers\\ProductController.cs",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Controllers\\ProductController.cs",
-              "RelativeToolTip": "WebApplicationTP2\\Controllers\\ProductController.cs",
-              "ViewState": "AgIAAJkAAAAAAAAAAAAuwKgAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-05T17:49:20.62Z",
-              "EditorCaption": ""
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "CategoryController.cs",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Controllers\\CategoryController.cs",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Controllers\\CategoryController.cs",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Controllers\\CategoryController.cs",
-              "RelativeToolTip": "WebApplicationTP2\\Controllers\\CategoryController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T19:24:28.302Z",
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Product\\Index.cshtml",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "WebApplicationTP2\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAcwMgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-04T18:28:24.804Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Shared\\_Layout.cshtml",
               "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Shared\\_Layout.cshtml",
               "RelativeToolTip": "WebApplicationTP2\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAkAAAAAAAAAA==",
+              "ViewState": "AgIAAAgCAAAAAAAAAAAowB4CAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-10-01T19:56:12.688Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_CategoriesMenu.cshtml",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Shared\\_CategoriesMenu.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Shared\\_CategoriesMenu.cshtml",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Shared\\_CategoriesMenu.cshtml",
+              "RelativeToolTip": "WebApplicationTP2\\Views\\Shared\\_CategoriesMenu.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAcwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-08T08:39:50.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Program.cs",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Program.cs",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Program.cs",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Program.cs",
-              "RelativeToolTip": "WebApplicationTP2\\Program.cs",
-              "ViewState": "AgIAAHEAAAAAAAAAAAAAwHoAAAAcAAAAAAAAAA==",
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Controllers\\ProductController.cs",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "WebApplicationTP2\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAcwDcAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T16:33:50.091Z",
+              "WhenOpened": "2025-10-05T17:49:20.62Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "site.js",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\wwwroot\\js\\site.js",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\wwwroot\\js\\site.js",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\wwwroot\\js\\site.js",
-              "RelativeToolTip": "WebApplicationTP2\\wwwroot\\js\\site.js",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2025-10-05T20:15:06.346Z",
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Models\\Repositories\\ProductRepository.cs",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "WebApplicationTP2\\Models\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAuwDgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T16:27:17.546Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "EditUsersInRole.cshtml",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\admin\\EditUsersInRole.cshtml",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\admin\\EditUsersInRole.cshtml",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\admin\\EditUsersInRole.cshtml",
-              "RelativeToolTip": "WebApplicationTP2\\Views\\admin\\EditUsersInRole.cshtml",
-              "ViewState": "AgIAAC8AAAAAAAAAAAAQwDUAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-05T20:13:50.504Z",
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Repositories\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Models\\Repositories\\IProductRepository.cs",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Repositories\\IProductRepository.cs",
+              "RelativeToolTip": "WebApplicationTP2\\Models\\Repositories\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T16:25:56.615Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "EditRole.cshtml",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\admin\\EditRole.cshtml",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\admin\\EditRole.cshtml",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\admin\\EditRole.cshtml",
-              "RelativeToolTip": "WebApplicationTP2\\Views\\admin\\EditRole.cshtml",
-              "ViewState": "AgIAAEEAAAAAAAAAAAAQwFkAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-05T20:13:23.815Z",
+              "Title": "ProduitPaginationViewModel.cs",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\ProduitPaginationViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\ViewModels\\ProduitPaginationViewModel.cs",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\ProduitPaginationViewModel.cs",
+              "RelativeToolTip": "WebApplicationTP2\\ViewModels\\ProduitPaginationViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T20:15:01.737Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "ListRoles.cshtml",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\admin\\ListRoles.cshtml",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\admin\\ListRoles.cshtml",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\admin\\ListRoles.cshtml",
-              "RelativeToolTip": "WebApplicationTP2\\Views\\admin\\ListRoles.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-05T20:12:48.827Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "CreateRole.cshtml",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\admin\\CreateRole.cshtml",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\admin\\CreateRole.cshtml",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\admin\\CreateRole.cshtml",
-              "RelativeToolTip": "WebApplicationTP2\\Views\\admin\\CreateRole.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-05T20:12:23.536Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "UserRoleViewModel.cs",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\UserRoleViewModel.cs",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\ViewModels\\UserRoleViewModel.cs",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\UserRoleViewModel.cs",
-              "RelativeToolTip": "WebApplicationTP2\\ViewModels\\UserRoleViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-05T20:11:06.606Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "AdminController.cs",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Controllers\\AdminController.cs",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Controllers\\AdminController.cs",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Controllers\\AdminController.cs",
-              "RelativeToolTip": "WebApplicationTP2\\Controllers\\AdminController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-05T17:56:58.645Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
               "Title": "EditRoleViewModel.cs",
               "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\EditRoleViewModel.cs",
               "RelativeDocumentMoniker": "WebApplicationTP2\\ViewModels\\EditRoleViewModel.cs",
@@ -381,414 +401,232 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "CreateRoleViewModel.cs",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\CreateRoleViewModel.cs",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\ViewModels\\CreateRoleViewModel.cs",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\CreateRoleViewModel.cs",
-              "RelativeToolTip": "WebApplicationTP2\\ViewModels\\CreateRoleViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAsAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-05T17:56:18.206Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "EditViewModel.cs",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\EditViewModel.cs",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\ViewModels\\EditViewModel.cs",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\EditViewModel.cs",
-              "RelativeToolTip": "WebApplicationTP2\\ViewModels\\EditViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T19:55:09.258Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "CreateViewModel.cs",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\CreateViewModel.cs",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\ViewModels\\CreateViewModel.cs",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\CreateViewModel.cs",
-              "RelativeToolTip": "WebApplicationTP2\\ViewModels\\CreateViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T19:55:04.548Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "CreateRole.cshtml",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\CreateRoleViewModel\\CreateRole.cshtml",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\ViewModels\\CreateRoleViewModel\\CreateRole.cshtml",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\CreateRoleViewModel\\CreateRole.cshtml",
-              "RelativeToolTip": "WebApplicationTP2\\ViewModels\\CreateRoleViewModel\\CreateRole.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-05T17:57:51.812Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "ProductRepository.cs",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Repositories\\ProductRepository.cs",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Models\\Repositories\\ProductRepository.cs",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Repositories\\ProductRepository.cs",
-              "RelativeToolTip": "WebApplicationTP2\\Models\\Repositories\\ProductRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T16:27:17.546Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "IProductRepository.cs",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Repositories\\IProductRepository.cs",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Models\\Repositories\\IProductRepository.cs",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Repositories\\IProductRepository.cs",
-              "RelativeToolTip": "WebApplicationTP2\\Models\\Repositories\\IProductRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T16:25:56.615Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "AccountController.cs",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Controllers\\AccountController.cs",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Controllers\\AccountController.cs",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Controllers\\AccountController.cs",
-              "RelativeToolTip": "WebApplicationTP2\\Controllers\\AccountController.cs",
-              "ViewState": "AgIAAFEAAAAAAAAAAAAowDUAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-05T17:37:06.275Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "LoginViewModel.cs",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\LoginViewModel.cs",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\ViewModels\\LoginViewModel.cs",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\LoginViewModel.cs",
-              "RelativeToolTip": "WebApplicationTP2\\ViewModels\\LoginViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-05T17:39:30.874Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "CategoryRepository.cs",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Repositories\\CategoryRepository.cs",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Models\\Repositories\\CategoryRepository.cs",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Repositories\\CategoryRepository.cs",
-              "RelativeToolTip": "WebApplicationTP2\\Models\\Repositories\\CategoryRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T16:29:09.154Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 8,
               "Title": "AccessDenied.cshtml",
               "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Account\\AccessDenied.cshtml",
               "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Account\\AccessDenied.cshtml",
               "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Account\\AccessDenied.cshtml",
               "RelativeToolTip": "WebApplicationTP2\\Views\\Account\\AccessDenied.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-10-05T19:44:26.806Z",
               "EditorCaption": ""
             },
             {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "Login.cshtml",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Account\\Login.cshtml",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Account\\Login.cshtml",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Account\\Login.cshtml",
-              "RelativeToolTip": "WebApplicationTP2\\Views\\Account\\Login.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-05T17:42:19.702Z",
-              "EditorCaption": ""
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "Register.cshtml",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Account\\Register.cshtml",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Account\\Register.cshtml",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Account\\Register.cshtml",
-              "RelativeToolTip": "WebApplicationTP2\\Views\\Account\\Register.cshtml",
-              "ViewState": "AgIAAJcAAAAAAAAAAAAgwKAAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-05T19:29:04.653Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "RegisterViewModel.cs",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\RegisterViewModel.cs",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\ViewModels\\RegisterViewModel.cs",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\RegisterViewModel.cs",
-              "RelativeToolTip": "WebApplicationTP2\\ViewModels\\RegisterViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "DocumentIndex": 9,
+              "Title": "20251010195757_AddPanierAndOrderTables.cs",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Migrations\\20251010195757_AddPanierAndOrderTables.cs",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Migrations\\20251010195757_AddPanierAndOrderTables.cs",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Migrations\\20251010195757_AddPanierAndOrderTables.cs",
+              "RelativeToolTip": "WebApplicationTP2\\Migrations\\20251010195757_AddPanierAndOrderTables.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-05T17:35:37.666Z",
+              "WhenOpened": "2025-10-10T19:57:58.856Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Program.cs",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Program.cs",
+              "RelativeToolTip": "WebApplicationTP2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T16:33:50.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Confirmation.cshtml",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Panier\\Confirmation.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Panier\\Confirmation.cshtml",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Panier\\Confirmation.cshtml",
+              "RelativeToolTip": "WebApplicationTP2\\Views\\Panier\\Confirmation.cshtml",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAAwHQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-10T19:49:26.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Panier\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Panier\\Checkout.cshtml",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Panier\\Checkout.cshtml",
+              "RelativeToolTip": "WebApplicationTP2\\Views\\Panier\\Checkout.cshtml",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAAwIEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-10T19:49:03.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PanierController.cs",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Controllers\\PanierController.cs",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Controllers\\PanierController.cs",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Controllers\\PanierController.cs",
+              "RelativeToolTip": "WebApplicationTP2\\Controllers\\PanierController.cs",
+              "ViewState": "AgIAALUAAAAAAAAAAAAAwNEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T19:39:10.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Panier\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Panier\\Index.cshtml",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Panier\\Index.cshtml",
+              "RelativeToolTip": "WebApplicationTP2\\Views\\Panier\\Index.cshtml",
+              "ViewState": "AgIAALgAAAAAAAAAAAAAwNQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-10T19:40:26.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Repositories\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Models\\Repositories\\OrderRepository.cs",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Repositories\\OrderRepository.cs",
+              "RelativeToolTip": "WebApplicationTP2\\Models\\Repositories\\OrderRepository.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAwD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T19:47:52.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Repositories\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Models\\Repositories\\IOrderRepository.cs",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Repositories\\IOrderRepository.cs",
+              "RelativeToolTip": "WebApplicationTP2\\Models\\Repositories\\IOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T19:47:12.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OrderViewModel.cs",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\OrderViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\ViewModels\\OrderViewModel.cs",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\OrderViewModel.cs",
+              "RelativeToolTip": "WebApplicationTP2\\ViewModels\\OrderViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T19:46:27.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Item.cs",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Help\\Item.cs",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Models\\Help\\Item.cs",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Help\\Item.cs",
+              "RelativeToolTip": "WebApplicationTP2\\Models\\Help\\Item.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T09:15:55.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Listecart.cs",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Help\\Listecart.cs",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Models\\Help\\Listecart.cs",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Help\\Listecart.cs",
+              "RelativeToolTip": "WebApplicationTP2\\Models\\Help\\Listecart.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAwEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T09:16:34.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\AppDbContext.cs",
               "RelativeDocumentMoniker": "WebApplicationTP2\\Models\\AppDbContext.cs",
               "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\AppDbContext.cs",
               "RelativeToolTip": "WebApplicationTP2\\Models\\AppDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-01T16:24:18.402Z",
               "EditorCaption": ""
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Models\\OrderItem.cs",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\OrderItem.cs",
+              "RelativeToolTip": "WebApplicationTP2\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T19:44:08.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Order.cs",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Models\\Order.cs",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Order.cs",
+              "RelativeToolTip": "WebApplicationTP2\\Models\\Order.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T19:43:48.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Commande.cs",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Commande.cs",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Models\\Commande.cs",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Commande.cs",
+              "RelativeToolTip": "WebApplicationTP2\\Models\\Commande.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T19:37:48.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Panier.cs",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Panier.cs",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Models\\Panier.cs",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Panier.cs",
+              "RelativeToolTip": "WebApplicationTP2\\Models\\Panier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T19:35:21.735Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 26,
-              "Title": "Delete.cshtml",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Category\\Delete.cshtml",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Category\\Delete.cshtml",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Category\\Delete.cshtml",
-              "RelativeToolTip": "WebApplicationTP2\\Views\\Category\\Delete.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkBAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-01T19:22:42.023Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "WebApplicationTP2",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\WebApplicationTP2.csproj",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\WebApplicationTP2.csproj",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\WebApplicationTP2.csproj",
-              "RelativeToolTip": "WebApplicationTP2\\WebApplicationTP2.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-10-05T17:32:54.812Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "20251005173021_MajIdentity.cs",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Migrations\\20251005173021_MajIdentity.cs",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Migrations\\20251005173021_MajIdentity.cs",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Migrations\\20251005173021_MajIdentity.cs",
-              "RelativeToolTip": "WebApplicationTP2\\Migrations\\20251005173021_MajIdentity.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-05T17:30:22.222Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "_ProductCards.cshtml",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Shared\\_ProductCards.cshtml",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Shared\\_ProductCards.cshtml",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Shared\\_ProductCards.cshtml",
-              "RelativeToolTip": "WebApplicationTP2\\Views\\Shared\\_ProductCards.cshtml",
-              "ViewState": "AgIAADIAAAAAAAAAAAAYwD4AAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-01T19:59:19.333Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "_ValidationScriptsPartial.cshtml",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
-              "RelativeToolTip": "WebApplicationTP2\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-01T19:59:25.275Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Category\\Create.cshtml",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Category\\Create.cshtml",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Category\\Create.cshtml",
-              "RelativeToolTip": "WebApplicationTP2\\Views\\Category\\Create.cshtml",
-              "ViewState": "AgIAAJ4AAAAAAAAAAAAYwLgAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-01T19:32:36.416Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "Details.cshtml",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Category\\Details.cshtml",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Category\\Details.cshtml",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Category\\Details.cshtml",
-              "RelativeToolTip": "WebApplicationTP2\\Views\\Category\\Details.cshtml",
-              "ViewState": "AgIAAM0AAAAAAAAAAAAYwOcAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-01T19:21:52.123Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 33,
-              "Title": "Edit.cshtml",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Category\\Edit.cshtml",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Category\\Edit.cshtml",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Category\\Edit.cshtml",
-              "RelativeToolTip": "WebApplicationTP2\\Views\\Category\\Edit.cshtml",
-              "ViewState": "AgIAALwAAAAAAAAAAAAYwNYAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-01T19:20:32.931Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 34,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Category\\Index.cshtml",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Category\\Index.cshtml",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Category\\Index.cshtml",
-              "RelativeToolTip": "WebApplicationTP2\\Views\\Category\\Index.cshtml",
-              "ViewState": "AgIAAOcAAAAAAAAAAAAYwPMAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-01T19:23:54.076Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 35,
-              "Title": "Edit.cshtml",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Product\\Edit.cshtml",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Product\\Edit.cshtml",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Product\\Edit.cshtml",
-              "RelativeToolTip": "WebApplicationTP2\\Views\\Product\\Edit.cshtml",
-              "ViewState": "AgIAAHkBAAAAAAAAAAAYwIkBAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-04T18:39:28.457Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 36,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Product\\Index.cshtml",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Product\\Index.cshtml",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Product\\Index.cshtml",
-              "RelativeToolTip": "WebApplicationTP2\\Views\\Product\\Index.cshtml",
-              "ViewState": "AgIAAEcBAAAAAAAAAAAYwGEBAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-04T18:28:24.804Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 37,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Home\\Index.cshtml",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "WebApplicationTP2\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-01T19:55:33.141Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 38,
-              "Title": "Privacy.cshtml",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Home\\Privacy.cshtml",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Home\\Privacy.cshtml",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Home\\Privacy.cshtml",
-              "RelativeToolTip": "WebApplicationTP2\\Views\\Home\\Privacy.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-01T19:55:35.598Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 39,
-              "Title": "ICategoryRepository.cs",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Repositories\\ICategoryRepository.cs",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Models\\Repositories\\ICategoryRepository.cs",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Repositories\\ICategoryRepository.cs",
-              "RelativeToolTip": "WebApplicationTP2\\Models\\Repositories\\ICategoryRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T16:26:31.936Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 40,
-              "Title": "ErrorViewModel.cs",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\ErrorViewModel.cs",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Models\\ErrorViewModel.cs",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\ErrorViewModel.cs",
-              "RelativeToolTip": "WebApplicationTP2\\Models\\ErrorViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-04T18:46:47.332Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 41,
-              "Title": "Product.cs",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Product.cs",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Models\\Product.cs",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Product.cs",
-              "RelativeToolTip": "WebApplicationTP2\\Models\\Product.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T16:22:17.857Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 42,
-              "Title": "_ViewStart.cshtml",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\_ViewStart.cshtml",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\_ViewStart.cshtml",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\_ViewStart.cshtml",
-              "RelativeToolTip": "WebApplicationTP2\\Views\\_ViewStart.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-01T19:55:41.205Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 43,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\_ViewImports.cshtml",
@@ -801,96 +639,526 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
-              "Title": "Delete.cshtml",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Product\\Delete.cshtml",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Product\\Delete.cshtml",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Product\\Delete.cshtml",
-              "RelativeToolTip": "WebApplicationTP2\\Views\\Product\\Delete.cshtml",
-              "ViewState": "AgIAADABAAAAAAAAAAAYwEoBAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-04T18:39:45.558Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 45,
-              "Title": "Details.cshtml",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Product\\Details.cshtml",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Product\\Details.cshtml",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Product\\Details.cshtml",
-              "RelativeToolTip": "WebApplicationTP2\\Views\\Product\\Details.cshtml",
-              "ViewState": "AgIAAL0BAAAAAAAAAAAYwNcBAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-04T18:36:20.347Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 46,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Product\\Create.cshtml",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Product\\Create.cshtml",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Product\\Create.cshtml",
-              "RelativeToolTip": "WebApplicationTP2\\Views\\Product\\Create.cshtml",
-              "ViewState": "AgIAAM0BAAAAAAAAAAAYwOcBAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-04T18:32:05.025Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 25,
               "Title": "Error.cshtml",
               "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Shared\\Error.cshtml",
               "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Shared\\Error.cshtml",
               "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Shared\\Error.cshtml",
               "RelativeToolTip": "WebApplicationTP2\\Views\\Shared\\Error.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAADAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-10-04T18:18:04.581Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
-              "Title": "Microsoft.Common.CurrentVersion.targets",
-              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
-              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
-              "ViewState": "AgIAAAIVAAAAAAAAAAAMwBEVAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
-              "WhenOpened": "2025-10-01T19:42:50.243Z",
+              "DocumentIndex": 27,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "WebApplicationTP2\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T19:59:25.275Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 49,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "WebApplicationTP2\\Controllers\\HomeController.cs",
-              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "WebApplicationTP2\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 28,
+              "Title": "_ProductCards.cshtml",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Shared\\_ProductCards.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Shared\\_ProductCards.cshtml",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Shared\\_ProductCards.cshtml",
+              "RelativeToolTip": "WebApplicationTP2\\Views\\Shared\\_ProductCards.cshtml",
+              "ViewState": "AgIAACYBAAAAAAAAAAAAwEIBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T19:59:19.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Product\\Edit.cshtml",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "WebApplicationTP2\\Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAAHcBAAAAAAAAAAAAwJMBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-04T18:39:28.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Product\\Details.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Product\\Details.cshtml",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Product\\Details.cshtml",
+              "RelativeToolTip": "WebApplicationTP2\\Views\\Product\\Details.cshtml",
+              "ViewState": "AgIAALsBAAAAAAAAAAAAwNcBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-04T18:36:20.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Product\\Delete.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Product\\Delete.cshtml",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Product\\Delete.cshtml",
+              "RelativeToolTip": "WebApplicationTP2\\Views\\Product\\Delete.cshtml",
+              "ViewState": "AgIAAC4BAAAAAAAAAAAAwEoBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-04T18:39:45.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Product\\Create.cshtml",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "WebApplicationTP2\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAMsBAAAAAAAAAAAAwOcBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-04T18:32:05.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CreateRoleViewModel.cs",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\CreateRoleViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\ViewModels\\CreateRoleViewModel.cs",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\CreateRoleViewModel.cs",
+              "RelativeToolTip": "WebApplicationTP2\\ViewModels\\CreateRoleViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T19:55:21.199Z",
+              "WhenOpened": "2025-10-05T17:56:18.206Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 34,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Repositories\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Models\\Repositories\\ICategoryRepository.cs",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Repositories\\ICategoryRepository.cs",
+              "RelativeToolTip": "WebApplicationTP2\\Models\\Repositories\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T16:26:31.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Repositories\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Models\\Repositories\\CategoryRepository.cs",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Repositories\\CategoryRepository.cs",
+              "RelativeToolTip": "WebApplicationTP2\\Models\\Repositories\\CategoryRepository.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA+wCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T16:29:09.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Product.cs",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Models\\Product.cs",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Product.cs",
+              "RelativeToolTip": "WebApplicationTP2\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T16:22:17.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Models\\ErrorViewModel.cs",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "WebApplicationTP2\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T18:46:47.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
               "Title": "Category.cs",
               "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Category.cs",
               "RelativeDocumentMoniker": "WebApplicationTP2\\Models\\Category.cs",
               "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Models\\Category.cs",
               "RelativeToolTip": "WebApplicationTP2\\Models\\Category.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-01T16:22:44.371Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Controllers\\HomeController.cs",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebApplicationTP2\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAmwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T19:55:21.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Controllers\\CategoryController.cs",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "WebApplicationTP2\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAuwGMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T19:24:28.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Controllers\\AdminController.cs",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "WebApplicationTP2\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAANAAAAAAAAAAAAAAAOsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T17:56:58.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Controllers\\AccountController.cs",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "WebApplicationTP2\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAuwF0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T17:37:06.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "site.js",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\wwwroot\\js\\site.js",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "WebApplicationTP2\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAwCkAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-05T20:15:06.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Monscript.js",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\wwwroot\\js\\Monscript.js",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\wwwroot\\js\\Monscript.js",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\wwwroot\\js\\Monscript.js",
+              "RelativeToolTip": "WebApplicationTP2\\wwwroot\\js\\Monscript.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-08T09:50:44.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Home\\Index.cshtml",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "WebApplicationTP2\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T19:55:33.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "WebApplicationTP2\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T19:55:35.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "EditUsersInRole.cshtml",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\admin\\EditUsersInRole.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\admin\\EditUsersInRole.cshtml",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\admin\\EditUsersInRole.cshtml",
+              "RelativeToolTip": "WebApplicationTP2\\Views\\admin\\EditUsersInRole.cshtml",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAQwDUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T20:13:50.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "EditRole.cshtml",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\admin\\EditRole.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\admin\\EditRole.cshtml",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\admin\\EditRole.cshtml",
+              "RelativeToolTip": "WebApplicationTP2\\Views\\admin\\EditRole.cshtml",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAQwFkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T20:13:23.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ListRoles.cshtml",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\admin\\ListRoles.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\admin\\ListRoles.cshtml",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\admin\\ListRoles.cshtml",
+              "RelativeToolTip": "WebApplicationTP2\\Views\\admin\\ListRoles.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T20:12:48.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "CreateRole.cshtml",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\admin\\CreateRole.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\admin\\CreateRole.cshtml",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\admin\\CreateRole.cshtml",
+              "RelativeToolTip": "WebApplicationTP2\\Views\\admin\\CreateRole.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T20:12:23.536Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 51,
+              "Title": "UserRoleViewModel.cs",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\UserRoleViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\ViewModels\\UserRoleViewModel.cs",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\UserRoleViewModel.cs",
+              "RelativeToolTip": "WebApplicationTP2\\ViewModels\\UserRoleViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T20:11:06.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "EditViewModel.cs",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\EditViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\ViewModels\\EditViewModel.cs",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\EditViewModel.cs",
+              "RelativeToolTip": "WebApplicationTP2\\ViewModels\\EditViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T19:55:09.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "CreateViewModel.cs",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\CreateViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\ViewModels\\CreateViewModel.cs",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\CreateViewModel.cs",
+              "RelativeToolTip": "WebApplicationTP2\\ViewModels\\CreateViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T19:55:04.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "CreateRole.cshtml",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\CreateRoleViewModel\\CreateRole.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\ViewModels\\CreateRoleViewModel\\CreateRole.cshtml",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\CreateRoleViewModel\\CreateRole.cshtml",
+              "RelativeToolTip": "WebApplicationTP2\\ViewModels\\CreateRoleViewModel\\CreateRole.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T17:57:51.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "WebApplicationTP2\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T17:39:30.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Account\\Login.cshtml",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "WebApplicationTP2\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T17:42:19.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Account\\Register.cshtml",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "WebApplicationTP2\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAgwKAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T19:29:04.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\ViewModels\\RegisterViewModel.cs",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\ViewModels\\RegisterViewModel.cs",
+              "RelativeToolTip": "WebApplicationTP2\\ViewModels\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T17:35:37.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Category\\Delete.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Category\\Delete.cshtml",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Category\\Delete.cshtml",
+              "RelativeToolTip": "WebApplicationTP2\\Views\\Category\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T19:22:42.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "WebApplicationTP2.csproj",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\WebApplicationTP2.csproj",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\WebApplicationTP2.csproj",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\WebApplicationTP2.csproj",
+              "RelativeToolTip": "WebApplicationTP2\\WebApplicationTP2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-05T17:32:54.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "20251005173021_MajIdentity.cs",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Migrations\\20251005173021_MajIdentity.cs",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Migrations\\20251005173021_MajIdentity.cs",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Migrations\\20251005173021_MajIdentity.cs",
+              "RelativeToolTip": "WebApplicationTP2\\Migrations\\20251005173021_MajIdentity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T17:30:22.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Category\\Create.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Category\\Create.cshtml",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Category\\Create.cshtml",
+              "RelativeToolTip": "WebApplicationTP2\\Views\\Category\\Create.cshtml",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAYwLgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T19:32:36.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Category\\Details.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Category\\Details.cshtml",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Category\\Details.cshtml",
+              "RelativeToolTip": "WebApplicationTP2\\Views\\Category\\Details.cshtml",
+              "ViewState": "AgIAAM0AAAAAAAAAAAAYwOcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T19:21:52.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Category\\Edit.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Category\\Edit.cshtml",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Category\\Edit.cshtml",
+              "RelativeToolTip": "WebApplicationTP2\\Views\\Category\\Edit.cshtml",
+              "ViewState": "AgIAALwAAAAAAAAAAAAYwNYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T19:20:32.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\Category\\Index.cshtml",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "WebApplicationTP2\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAOcAAAAAAAAAAAAYwPMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T19:23:54.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationTP2\\Views\\_ViewStart.cshtml",
+              "ToolTip": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "WebApplicationTP2\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T19:55:41.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAAIVAAAAAAAAAAAMwBEVAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-10-01T19:42:50.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
               "Title": "appsettings.json",
               "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\appsettings.json",
               "RelativeDocumentMoniker": "WebApplicationTP2\\appsettings.json",
@@ -898,12 +1166,11 @@
               "RelativeToolTip": "WebApplicationTP2\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-10-01T16:34:22.788Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-01T16:34:22.788Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 52,
+              "DocumentIndex": 69,
               "Title": "20251001163819_InitialCreate.cs",
               "DocumentMoniker": "F:\\GNLT11\\.net\\WebApplicationTP2\\WebApplicationTP2\\Migrations\\20251001163819_InitialCreate.cs",
               "RelativeDocumentMoniker": "WebApplicationTP2\\Migrations\\20251001163819_InitialCreate.cs",
@@ -911,8 +1178,7 @@
               "RelativeToolTip": "WebApplicationTP2\\Migrations\\20251001163819_InitialCreate.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T16:38:20.111Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-01T16:38:20.111Z"
             },
             {
               "$type": "Bookmark",

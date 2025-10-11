@@ -1,0 +1,80 @@
+﻿@* Views/Shared/_CategoriesMenu.cshtml *@
+@model IEnumerable<WebApplicationTP2.Models.Category>
+
+<div class="categories-sidebar">
+    <div class="card border-0 shadow-sm">
+        <div class="card-header bg-primary text-white">
+            <h5 class="mb-0">
+                <i class="bi bi-tags me-2"></i>Catégories
+            </h5>
+        </div>
+        <div class="card-body p-0">
+            <div class="list-group list-group-flush">
+                <a class="list-group-item list-group-item-action border-0 @(ViewContext.RouteData.Values["categoryId"] == null ? "active" : "")"
+                   asp-controller="Product"
+                   asp-action="Index"
+                   asp-route-categoryId="">
+                    <i class="bi bi-grid-3x3-gap me-2"></i>Toutes les catégories
+                </a>
+
+                @if (Model == null || !Model.Any())
+                {
+                    <li class="list-group-item text-muted border-0">
+                        <i class="bi bi-info-circle me-2"></i>Aucune catégorie disponible
+                    </li>
+                }
+                else
+                {
+                    @foreach (var category in Model)
+                    {
+                        <a class="list-group-item list-group-item-action border-0
+                                          @(ViewContext.RouteData.Values["categoryId"]?.ToString() == category.CategoryId.ToString() ? "active" : "")"
+                           asp-controller="Product"
+                           asp-action="Index"
+                           asp-route-categoryId="@category.CategoryId">
+                            <i class="bi bi-tag me-2"></i>@category.CategoryName
+                        </a>
+                    }
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .categories-sidebar {
+        position: sticky;
+        top: 120px;
+    }
+
+    .list-group-item {
+        padding: 12px 16px;
+        border: none;
+        transition: all 0.3s ease;
+        color: #64748b;
+        font-weight: 500;
+    }
+
+        .list-group-item:hover {
+            background-color: #f1f5f9;
+            color: #2563eb;
+            transform: translateX(5px);
+        }
+
+        .list-group-item.active {
+            background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+            border: none;
+            color: white;
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+        }
+
+    .card {
+        border-radius: 12px;
+        overflow: hidden;
+    }
+
+    .card-header {
+        border-radius: 12px 12px 0 0 !important;
+        padding: 16px 20px;
+    }
+</style>
